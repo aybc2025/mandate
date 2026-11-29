@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "checkedAt": "2026-11-28T12:54:48Z",
+  "updated": "2026-11-29",
+  "checkedAt": "2026-11-29T12:51:36Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -21,12 +21,12 @@
   ],
   "formallySigned": [],
   "status": {
-    "headline": "Eisenkot targets a government as early as Dec 2; Together not yet signed; Democrats deal agreed in principle, not reported signed",
-    "summary": "Gadi Eisenkot's mandate runs to December 6 (extendable by up to 14 days), and the Jerusalem Post reports the goal is to swear in a government as early as Wednesday, December 2. Yisrael Beiteinu agreed on November 24 to sign a coalition deal, and the Democrats agreed on terms on November 26; Eisenkot described both as signed agreements, but the Jerusalem Post and Jewish Chronicle describe the Democrats deal as agreed in principle ahead of signing, so the site lists neither as formally signed. Bennett's Together has not signed; his meeting with Eisenkot was moved to Sunday at Bennett's request, pending a detailed conscription framework. Unity talks with Likud continue, with each side blaming the other for the pace, and UTJ talks centre on the draft and on ending arrests of yeshiva students.",
+    "headline": "Netanyahu offers Eisenkot first turn as PM; Sunday talks end with gaps, no further meetings planned; Together not signed",
+    "summary": "Gadi Eisenkot's mandate runs to December 6 (extendable by up to 14 days). On Saturday Netanyahu said he would let Eisenkot serve first as prime minister in a unity government, and the two met on Sunday; a joint statement called the talks businesslike but cited substantial gaps, and Times of Israel reported no further meetings were planned. Yisrael Beiteinu and the Democrats have agreed to sign coalition deals, which outlets describe differently as announced, agreed in principle or signed, so the site lists neither as formally signed. Bennett's Together has not signed; talks on the haredi draft continue, and UTJ is divided over Netanyahu's offer.",
     "watch": [
-      "Will the Yashar–Democrats and Yashar–Yisrael Beiteinu agreements be confirmed as formally signed?",
-      "Will the Sunday Eisenkot–Bennett meeting produce a deal with Together?",
-      "Will UTJ's rabbinic leadership approve a draft-law framework, and will UTJ back or abstain on an Eisenkot government?",
+      "Will Likud and Yashar resume talks after Sunday's meeting, and how will the 24-hour test Eisenkot set be judged?",
+      "Will Together sign with Yashar, or pursue unity with Likud first?",
+      "Will UTJ open formal coalition talks with Yashar or lean toward Netanyahu's offer?",
       "Will a government be presented to the Knesset by about December 2, or will Eisenkot seek an extension?"
     ]
   },
@@ -93,7 +93,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Recommended Eisenkot. Bennett backs a unity government with Eisenkot as first prime minister; he has not signed a deal, and his meeting with Eisenkot was moved to Sunday pending a detailed conscription framework. Lapid's camp differs over whether Netanyahu can be in it. Bennett denies a Haaretz report of a back channel to Netanyahu's camp."
+      "stance": "Recommended Eisenkot. Bennett welcomed Netanyahu's Nov 28 offer but says the burden of proof is on Netanyahu; he has not signed with Yashar, and talks on the haredi draft continue. Lapid called the offer a con. Bennett denies a Haaretz report of a back channel to Netanyahu's camp."
     },
     {
       "id": "yashar",
@@ -109,7 +109,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Holds the mandate. Pursuing several tracks at once: unity talks with Likud, a haredi deal on the draft, and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24 to sign a coalition deal and reached terms with the Democrats on Nov 26; says it aims to sign with Together soon."
+      "stance": "Holds the mandate. Pursuing several tracks at once: unity talks with Likud, a haredi deal on the draft, and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24 to sign a coalition deal and reached terms with the Democrats on Nov 26; says it aims to sign with Together soon. Met Netanyahu on Nov 29; a joint statement called talks businesslike but cited substantial gaps. Says it stays committed to its bloc partners."
     },
     {
       "id": "yb",
@@ -141,7 +141,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. Talks with Yashar continue; the Jerusalem Post reports an agreement in principle on advancing judicial changes by consensus, with Ben-Gvir's place in a government unresolved. Eisenkot accuses Likud of stalling; Likud says its hand is extended."
+      "stance": "Calls for a 'national unity' government without Arab parties. On Nov 28 Netanyahu said he would let Eisenkot serve first as PM with himself alternate, and met Eisenkot on Nov 29; a joint statement cited substantial gaps. Ynet reports he wants a security-related delay before rotation."
     },
     {
       "id": "shas",
@@ -173,7 +173,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. In talks with Eisenkot and Liberman, led by Yaakov Asher; Liberman says its rabbis approved negotiating. Wants arrests of yeshiva students ended before a swearing-in, which Eisenkot is reported unwilling to make a precondition. A single outlet reported on Nov 26 draft-law understandings pending sign-off by Rabbi Hirsch; UTJ denies negotiating cabinet posts."
+      "stance": "Declined to recommend anyone. In talks with Eisenkot and Liberman, led by Yaakov Asher; wants arrests of yeshiva students ended before a swearing-in. A single outlet reported Nov 26 draft-law understandings pending rabbinic sign-off; UTJ denies negotiating posts. Divided on Netanyahu's Nov 28 offer: MK Porush favors it, an anonymous senior official rejects it; reportedly preparing for formal talks with Yashar."
     },
     {
       "id": "rz",
@@ -259,6 +259,108 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-11-29-netanyahu-eisenkot-meet-businesslike",
+      "date": "2026-11-29",
+      "title": "Netanyahu and Eisenkot meet; joint statement cites substantial gaps, no further meetings planned",
+      "text": "The two leaders met on Sunday morning in Herzliya. A joint Likud–Yashar statement called the talks businesslike, said they began with a security briefing, and said both sides were trying to bridge substantial gaps. Times of Israel reported, citing Hebrew media, that the negotiating teams did not plan more meetings. Eisenkot reportedly told Netanyahu he stays committed to his bloc partners and that Likud and its allies could join afterward on the government's guiding principles. No agreement was reported. Parallel Yashar–Together talks reportedly ran more than three hours, with the haredi draft the main sticking point.",
+      "tags": [
+        "unity",
+        "deal"
+      ],
+      "parties": [
+        "yashar",
+        "likud",
+        "together"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/"
+        },
+        {
+          "name": "JNS",
+          "url": "https://www.jns.org/news/israel-news/netanyahu-eisenkot-meet-say-significant-differences-remain-over-unity-government"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-utj-split-on-netanyahu-offer",
+      "date": "2026-11-28",
+      "title": "UTJ divided over Netanyahu's rotation offer",
+      "text": "UTJ MK Meir Porush called the offer the preferred option for now and urged Eisenkot to pursue unity with Netanyahu. An anonymous senior UTJ official, quoted by Ynet, rejected it and said it would not advance a draft law. Times of Israel reported UTJ is preparing for official coalition talks with Yashar.",
+      "tags": [
+        "haredim",
+        "unity"
+      ],
+      "parties": [
+        "utj",
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/ultra-orthodox-utj-split-by-netanyahus-latest-offer-for-unity-government-with-eisenkot/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-eisenkot-gives-netanyahu-24-hours",
+      "date": "2026-11-28",
+      "title": "Eisenkot invites Netanyahu to talks and says he will judge Likud's seriousness within 24 hours",
+      "text": "Responding on Saturday evening, Eisenkot invited Netanyahu and his team to meet that night in Herzliya. He said he would assess Likud's seriousness over the next 24 hours, that a detailed proposal sent through a back channel had received no reply, and that he had offered significant compromises before signing with Yisrael Beiteinu and the Democrats.",
+      "tags": [
+        "unity",
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-netanyahu-to-talks-tonight-says-he-has-24-hours-to-prove-his-rotation-offer-is-genuine/"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-netanyahu-offers-eisenkot-first-turn",
+      "date": "2026-11-28",
+      "title": "Netanyahu says he would let Eisenkot serve first as PM in a unity government",
+      "text": "In a Saturday statement, Netanyahu said he would agree to Eisenkot serving first as prime minister, with himself as alternate PM at the start of the term, and called for accelerated negotiations. He said such a government would include UTJ and Shas. Ynet reported he wants to stay PM for a period amid a possible security incident before any rotation; Eisenkot reportedly rejected that. Bennett welcomed the move but said the burden of proof is on Netanyahu. Lapid called it a con, Golan and Liberman rejected it, and Smotrich welcomed it.",
+      "tags": [
+        "unity",
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar",
+        "together",
+        "dem",
+        "yb",
+        "rz"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/"
+        },
+        {
+          "name": "Israel.com",
+          "url": "https://www.israel.com/news/bennett-welcomes-netanyahus-offer-of-an-eisenkot-first-unity-government"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-jpost-swearing-in-target-december-2",
       "date": "2026-11-28",
