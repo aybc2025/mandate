@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "checkedAt": "2026-11-29T12:51:36Z",
+  "updated": "2026-11-30",
+  "checkedAt": "2026-11-30T12:50:08Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -21,13 +21,13 @@
   ],
   "formallySigned": [],
   "status": {
-    "headline": "Netanyahu offers Eisenkot first turn as PM; Sunday talks end with gaps, no further meetings planned; Together not signed",
-    "summary": "Gadi Eisenkot's mandate runs to December 6 (extendable by up to 14 days). On Saturday Netanyahu said he would let Eisenkot serve first as prime minister in a unity government, and the two met on Sunday; a joint statement called the talks businesslike but cited substantial gaps, and Times of Israel reported no further meetings were planned. Yisrael Beiteinu and the Democrats have agreed to sign coalition deals, which outlets describe differently as announced, agreed in principle or signed, so the site lists neither as formally signed. Bennett's Together has not signed; talks on the haredi draft continue, and UTJ is divided over Netanyahu's offer.",
+    "headline": "Together still unsigned, wants Yashar-UTJ draft terms first; UTJ in first formal talks; mandate runs to Dec 6",
+    "summary": "Gadi Eisenkot's mandate runs to December 6, and President Herzog can extend it by up to 14 days. After Sunday's meeting with Netanyahu, which ended with substantial gaps and no further meetings planned, Reuters said Eisenkot appeared to have dropped the unity talks. Yisrael Beiteinu and the Democrats have agreed coalition deals with Yashar; outlets differ on whether these are signed. Bennett's Together made progress with Yashar on Sunday but has not signed and wants to see any UTJ draft terms first; UTJ held its first formal session with Yashar and has no deal.",
     "watch": [
-      "Will Likud and Yashar resume talks after Sunday's meeting, and how will the 24-hour test Eisenkot set be judged?",
-      "Will Together sign with Yashar, or pursue unity with Likud first?",
-      "Will UTJ open formal coalition talks with Yashar or lean toward Netanyahu's offer?",
-      "Will a government be presented to the Knesset by about December 2, or will Eisenkot seek an extension?"
+      "Will Together sign with Yashar once it sees any draft-law terms agreed with UTJ?",
+      "Will UTJ, whose leadership is reportedly split, agree a draft framework with Yashar or lean toward Netanyahu's offer?",
+      "Will Eisenkot present a government to the Knesset by December 6 (some reports point to a vote around December 7), or seek an extension to December 20?",
+      "Will Ra'am and the Joint List support or abstain on a confidence vote without formal coalition deals?"
     ]
   },
   "parties": [
@@ -93,7 +93,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Recommended Eisenkot. Bennett welcomed Netanyahu's Nov 28 offer but says the burden of proof is on Netanyahu; he has not signed with Yashar, and talks on the haredi draft continue. Lapid called the offer a con. Bennett denies a Haaretz report of a back channel to Netanyahu's camp."
+      "stance": "Recommended Eisenkot. Met him in Herzliya on Nov 29 while teams negotiated for hours; progress reported but nothing signed. Bennett reportedly will not sign until he reviews any Yashar-UTJ draft terms, and Ynet says he wants the Finance Ministry. He prefers a unity government with Likud; Lapid opposes sitting with Netanyahu. Bennett denies a Haaretz report of a back channel to Netanyahu's camp."
     },
     {
       "id": "yashar",
@@ -109,7 +109,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Holds the mandate. Pursuing several tracks at once: unity talks with Likud, a haredi deal on the draft, and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24 to sign a coalition deal and reached terms with the Democrats on Nov 26; says it aims to sign with Together soon. Met Netanyahu on Nov 29; a joint statement called talks businesslike but cited substantial gaps. Says it stays committed to its bloc partners."
+      "stance": "Holds the mandate. Pursuing several tracks at once: unity talks with Likud (stalled after the Nov 29 meeting), a haredi deal on the draft, and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24 and the Democrats on Nov 26 to coalition deals; has not signed with Together, whose talks showed progress on Nov 29. Says it stays committed to its bloc partners."
     },
     {
       "id": "yb",
@@ -173,7 +173,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. In talks with Eisenkot and Liberman, led by Yaakov Asher; wants arrests of yeshiva students ended before a swearing-in. A single outlet reported Nov 26 draft-law understandings pending rabbinic sign-off; UTJ denies negotiating posts. Divided on Netanyahu's Nov 28 offer: MK Porush favors it, an anonymous senior official rejects it; reportedly preparing for formal talks with Yashar."
+      "stance": "Declined to recommend anyone. Its negotiating team held a first formal session with Yashar on Nov 29 on draft-law principles; no deal has been reported. Reportedly divided: Asher and Goldknopf lean toward Eisenkot, Porush and Stark toward Netanyahu, with the rabbinical leadership to decide. Wants arrests of yeshiva students ended before a swearing-in; denies negotiating posts."
     },
     {
       "id": "rz",
@@ -981,6 +981,86 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-agree-to-haredi-rejection-of-reform-rabbi-mk-for-education-post"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-bennett-eisenkot-talks-progress-no-deal",
+      "date": "2026-11-29",
+      "title": "Bennett and Eisenkot talk for hours; progress reported, nothing signed",
+      "text": "Bennett met Eisenkot in Herzliya on Sunday while their teams negotiated for several hours. Sources close to Bennett described significant progress, but no agreement was signed and Yashar said only that team talks continue. Ynet, as relayed by Israel.com, reported that Bennett wants the Finance Ministry and a framework on service burdens; the Jerusalem Post said he is expected to want a haredi conscription framework before signing.",
+      "tags": [
+        "deal",
+        "haredim"
+      ],
+      "parties": [
+        "together",
+        "yashar",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/bennett-eisenkot-progress-lengthy-coalition-165732604.html"
+        },
+        {
+          "name": "Israel.com",
+          "url": "https://www.israel.com/news/bennett-and-eisenkot-advance-coalition-talks-eye-monday-swearing-in"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-utj-holds-first-formal-session-with-yashar",
+      "date": "2026-11-29",
+      "title": "UTJ negotiators hold first formal session with Yashar; party reported split",
+      "text": "Times of Israel reported that UTJ's negotiating team met Yashar formally for the first time on Sunday. HNGN reported the session lasted over four hours and dealt with draft-law principles, with Yashar's lawyer reportedly drafting a bill exempting full-time yeshiva students in a way meant to withstand Supreme Court review. UTJ is reportedly divided on whom to back, with the rabbinical leadership to decide; no deal has been reported.",
+      "tags": [
+        "haredim",
+        "deal"
+      ],
+      "parties": [
+        "utj",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+        },
+        {
+          "name": "HNGN",
+          "url": "https://hngn.com/articles/273998/20261130/eisenkot-rebuffs-netanyahu-rotation-trial-deal-talks-open.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-bennett-wants-utj-draft-terms-before-signing",
+      "date": "2026-11-30",
+      "title": "Reuters: Together will not sign until it sees any Yashar-UTJ draft terms",
+      "text": "A Reuters explainer said Bennett has told Eisenkot his party will not sign until it reviews the terms of any deal between Yashar and UTJ, and that Eisenkot appeared to abandon unity talks with Netanyahu after Sunday's meeting. It said UTJ and Ra'am have no formal deal with Yashar, that Eisenkot's mandate runs to December 6 with a possible extension to December 20, and that a minority government would need UTJ and the Arab-led parties at least to abstain. Times of Israel noted Yashar's faction chair asked MKs to keep December 7 clear for special preparations, which it said hinted at a possible Knesset vote.",
+      "tags": [
+        "deal",
+        "mandate",
+        "haredim"
+      ],
+      "parties": [
+        "together",
+        "yashar",
+        "utj",
+        "raam"
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via WHTC)",
+          "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
         }
       ]
     }
