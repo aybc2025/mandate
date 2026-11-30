@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Declared visual system — see CLAUDE.md. Every colour, size and radius used in
+/* Declared visual system — see ARCHITECTURE.md. Every colour, size and radius used in
    components must come from these tokens. */
 :root {
   --bg: #ffffff;

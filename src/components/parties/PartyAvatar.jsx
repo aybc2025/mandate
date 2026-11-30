@@ -1,6 +1,6 @@
 import { inkOn } from '../../lib/format'
 
-// Initials in party colour. Leader photos are deliberately not used (see CLAUDE.md).
+// Initials in party colour. Leader photos are deliberately not used (see ARCHITECTURE.md).
 export default function PartyAvatar({ party, size = 'size-11' }) {
   return (
     <span

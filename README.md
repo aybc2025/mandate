@@ -13,7 +13,7 @@ October 27, 2026 Knesset election. Updated every morning.
 
 ## How it's updated
 All changing content lives in [`public/data/coalition.json`](public/data/coalition.json).
-A Claude scheduled task follows [`UPDATE_TASK.md`](UPDATE_TASK.md) every day at 5:47 am Pacific,
+A scheduled task follows [`UPDATE_TASK.md`](UPDATE_TASK.md) every day at 5:47 am Pacific,
 edits that file, validates it and pushes. The push redeploys the site via GitHub Actions.
 
 ## Develop
@@ -26,4 +26,4 @@ npm run preview    # serve the build at /mandate/
 ```
 
 Stack: React + Vite, Tailwind CSS v4, vite-plugin-pwa, GitHub Pages. No backend, no keys.
-See [`CLAUDE.md`](CLAUDE.md) for architecture and decisions.
+See [`ARCHITECTURE.md`](ARCHITECTURE.md) for architecture and decisions.

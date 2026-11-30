@@ -1,4 +1,4 @@
-# CLAUDE.md — Mandate: Israel Coalition Watch
+# Mandate: Israel Coalition Watch — architecture and decisions
 
 English PWA tracking Israel's 2026 coalition negotiations. React + Vite + Tailwind v4 + vite-plugin-pwa,
 hosted on GitHub Pages at `https://aybc2025.github.io/mandate/`. No backend, no auth, no secrets.
@@ -17,7 +17,7 @@ validator all work. If it fails now, something changed: fix and re-run before ot
 
 ## Daily content updates
 - All changing content is `public/data/coalition.json`. The schema contract is `scripts/validate-data.mjs`.
-- A Claude scheduled task (5:47 am America/Vancouver, daily) follows `UPDATE_TASK.md`: research → edit
+- A scheduled task (5:47 am America/Vancouver, daily) follows `UPDATE_TASK.md`: research → edit
   JSON → validate → secret scan → commit `data: update YYYY-MM-DD …` → push to `main`.
 - CI runs the validator inside `npm run build`, so an invalid file never deploys.
 - If you change the schema, update **validator, UPDATE_TASK.md and the components** in the same commit.

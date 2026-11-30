@@ -22,7 +22,7 @@ export default defineConfig({
         'icons/icon-512-maskable.png',
       ],
       manifest: {
-        // id is deliberately NOT equal to start_url (see CLAUDE.md → PWA install identity)
+        // id is deliberately NOT equal to start_url (see ARCHITECTURE.md → PWA install identity)
         id: `${BASE}app`,
         name: 'Mandate: Israel Coalition Watch',
         short_name: 'Mandate',
