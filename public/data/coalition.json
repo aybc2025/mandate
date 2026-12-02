@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "checkedAt": "2026-12-01T12:49:02Z",
+  "updated": "2026-12-02",
+  "checkedAt": "2026-12-02T12:50:46Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -22,12 +22,12 @@
   ],
   "formallySigned": [],
   "status": {
-    "headline": "Yashar and Together agree to sign a coalition deal (not yet signed); UTJ talks hit draft snag; mandate runs to Dec 6",
-    "summary": "Gadi Eisenkot's mandate runs to December 6, and President Herzog can extend it by up to 14 days. On December 1 AFP, citing a Yashar statement, reported agreement with Bennett's Together on signing a coalition deal; no source reports it as signed, and Ynet earlier said Bennett was still waiting to review a conscription framework. Yisrael Beiteinu and the Democrats had already agreed deals with Yashar, with outlets differing on whether those are signed. UTJ, per Ynet, has no agreement, will not abstain on a confidence vote and wants legal assurances on any draft law, while Netanyahu-Eisenkot unity talks appear to have ended.",
+    "headline": "Eisenkot says bloc agreements are reached but holds off notifying Herzog pending UTJ rabbis; no deal reported signed; mandate runs to Dec 6",
+    "summary": "Gadi Eisenkot's mandate runs to December 6, and President Herzog can extend it by up to 14 days. On December 1 Eisenkot said coalition agreements had been reached with all parties of his bloc, and Yashar announced understandings with Bennett's Together; no source opened reports any deal as signed. Ynet reported that Eisenkot had hoped to tell Herzog within 24 hours he had formed a government but held off at Bennett's request until UTJ's rabbis decide on the draft framework. UTJ says it will not abstain on a confidence vote, and Netanyahu-Eisenkot unity talks appear to have ended.",
     "watch": [
-      "Will the Yashar-Together agreement, and the deals with Yisrael Beiteinu and the Democrats, be formally signed?",
-      "Will Yashar and UTJ agree on a draft-law framework that UTJ accepts and that is judged able to survive High Court review?",
-      "Will Eisenkot present a government to the Knesset by December 6 (some reports point to a vote around December 7), or seek an extension to December 20?",
+      "Will UTJ's rabbis accept a draft-law framework, and will Eisenkot then notify Herzog and call a Knesset vote?",
+      "Will the agreements with Together, Yisrael Beiteinu and the Democrats be formally signed, and on what conditions (Bennett ties his signature to the conscription legislation)?",
+      "Will the government be presented to the Knesset by December 6, or will Eisenkot seek an extension to December 20?",
       "Will Ra'am and the Joint List support or abstain on a confidence vote without formal coalition deals?"
     ]
   },
@@ -94,7 +94,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Recommended Eisenkot. On Dec 1 AFP, citing a Yashar statement, reported agreement on signing a coalition deal between Yashar and Together; no source reports it signed. Earlier reports said Bennett wanted to review the proposed conscription framework before signing and wanted the Finance Ministry. He had preferred a unity government with Likud; Lapid opposes sitting with Netanyahu."
+      "stance": "Recommended Eisenkot. On Dec 1 Yashar announced understandings with Together on a coalition agreement; per Ynet, Bennett would sign subject to approval of the conscription legislation and the government's composition. No source reports it signed. Reported portfolios include Finance, Foreign Affairs and Transportation, not finalized. Bennett had preferred a unity government with Likud; Lapid opposes sitting with Netanyahu."
     },
     {
       "id": "yashar",
@@ -110,7 +110,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Holds the mandate. Unity talks with Likud appear to have ended after the Nov 29 meeting; pursuing a haredi deal on the draft and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24, the Democrats on Nov 26 and, per a Dec 1 Yashar statement, Together on signing coalition deals; none is reported signed by every source. Spoke with President Trump by phone on Dec 1."
+      "stance": "Holds the mandate. Unity talks with Likud appear to have ended after the Nov 29 meeting; pursuing a haredi deal on the draft and Arab outside support. Agreed with Yisrael Beiteinu on Nov 24, the Democrats on Nov 26 and, per a Dec 1 Yashar statement, Together on signing coalition deals; none is reported signed by every source. Spoke with President Trump by phone on Dec 1. Per Ynet, held off on telling Herzog it had formed a government until UTJ's rabbis decide."
     },
     {
       "id": "yb",
@@ -142,7 +142,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. On Nov 28 Netanyahu said he would let Eisenkot serve first as PM with himself alternate, and met Eisenkot on Nov 29; a joint statement cited substantial gaps. Ynet reports he wants a security-related delay before rotation."
+      "stance": "Calls for a 'national unity' government without Arab parties. On Nov 28 Netanyahu said he would let Eisenkot serve first as PM with himself alternate, and met Eisenkot on Nov 29; a joint statement cited substantial gaps. Ynet reports he wants a security-related delay before rotation. Netanyahu called for a Dec 1 protest outside the Knesset against a government relying on Arab parties."
     },
     {
       "id": "shas",
@@ -174,7 +174,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. Held a first formal session with Yashar on Nov 29 on draft-law principles. Per Ynet on Dec 1, it will not abstain on a confidence vote (yes only after exemption legislation passes, otherwise no) and wants legal assurances on the draft law before a government forms; no deal reported. Reportedly divided, with the rabbinical leadership to decide."
+      "stance": "Declined to recommend anyone. Held a first formal session with Yashar on Nov 29 on draft-law principles. Per Ynet on Dec 1, it will not abstain on a confidence vote (yes only after exemption legislation passes, otherwise no) and wants legal assurances on the draft law before a government forms; no deal reported. Reportedly divided; Rabbis Lando and Hirsch were to review Yashar's draft framework and decide whether to proceed, and no decision had been reported at last check."
     },
     {
       "id": "rz",
@@ -1128,6 +1128,86 @@
         {
           "name": "Daily Maverick (Reuters)",
           "url": "https://www.dailymaverick.co.za/article/2026-12-01-israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-bloc-leaders-hold-off-announcement",
+      "date": "2026-12-01",
+      "title": "Change bloc leaders hold off on announcing a government while awaiting UTJ rabbis",
+      "text": "Ynet reported that after a Tuesday evening meeting in Herzliya, Eisenkot, who had hoped to tell President Herzog within 24 hours that he had formed a government, held off because Bennett wanted to see the UTJ agreements first. The leaders agreed to wait for Rabbis Dov Lando and Moshe Hillel Hirsch to decide whether UTJ will back the government. Yashar announced understandings with Bennett's party; Ynet said Bennett would sign subject to approval of the conscription legislation and the government's composition. Eisenkot wrote that agreements were reached with all parties of the change bloc.",
+      "tags": [
+        "deal",
+        "haredim"
+      ],
+      "parties": [
+        "yashar",
+        "together",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/sjmjts2k7g"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916782"
+        },
+        {
+          "name": "Jewish Journal (JTA)",
+          "url": "https://jewishjournal.com/israel/394628/eisenkot-bennett-reach-coalition-agreement-paving-way-for-minority-government-in-israel/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-right-wing-knesset-protest",
+      "date": "2026-12-01",
+      "title": "Right-wing activists rally outside Knesset at Netanyahu's call; Yashar condemns the rhetoric",
+      "text": "Tekuma and Im Tirtzu organized a demonstration outside the Knesset against a possible Eisenkot government backed by Arab parties, after Netanyahu urged people to attend. The Jerusalem Post named ministers Levin, Kisch, Smotrich and Ben-Gvir as confirming attendance. A Yashar statement denounced the protest and said some chants amounted to incitement to violence.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916779"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-cabinet-posts-reports",
+      "date": "2026-12-02",
+      "title": "Reports on prospective cabinet posts for Together and Yisrael Beiteinu figures",
+      "text": "Lapid announced that Noam Tibon will serve as environmental protection minister and Ram Ben-Barak as deputy foreign minister in the incoming government. N12, as relayed by i24NEWS, reported Eisenkot is expected to name Liberman acting prime minister and defense minister; i24NEWS presented this as unconfirmed. Ynet had reported Together would receive the finance, foreign affairs and transportation portfolios, with allocations not finalized.",
+      "tags": [
+        "deal"
+      ],
+      "parties": [
+        "together",
+        "yb",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/international/artc-eisenkot-expected-to-appoint-lieberman-acting-pm-and-defense-minister-reviving-long-vacant-post-report-live-blog"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-02/live-updates-916805"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/skpgg5h1xe"
         }
       ]
     }
