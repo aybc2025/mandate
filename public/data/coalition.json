@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "checkedAt": "2026-12-04T12:55:00Z",
+  "updated": "2026-12-05",
+  "checkedAt": "2026-12-05T13:05:00Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -22,13 +22,13 @@
   ],
   "formallySigned": [],
   "status": {
-    "headline": "Eisenkot briefs Herzog as UTJ rabbis are set to weigh the draft deal Saturday night; mandate expires Dec 6, extension possible",
-    "summary": "Eisenkot's mandate runs to Sunday, December 6, and President Herzog can extend it by up to 14 days; Eisenkot met Herzog on December 4 and Ynet reported he was considering an extension, though no request has been reported. His bloc's leaders, without Bennett but with a representative of the six B'Yachad MKs who broke with him, agreed on next steps on December 3 and are waiting for UTJ's rabbis, who are to be presented the draft framework on Saturday night. Yashar's faction meeting showed divisions, with Speaker Kahana urging that unity with Likud stay on the table. No coalition deal is reported signed by every source.",
+    "headline": "Eisenkot's mandate expires Sunday; reports say he may declare a government even without UTJ, or seek an extension",
+    "summary": "Eisenkot's mandate runs to Sunday, December 6, and President Herzog can extend it by up to 14 days; Channel 12 reported on December 5 that Eisenkot plans to declare on Saturday night or Sunday that he can form a government, even without UTJ, while Channel 13 said he was weighing an extension. UTJ's rabbis are to give their answer on the Yashar draft framework no earlier than Saturday night, with yeshiva attendance monitoring the main reported dispute. Eisenkot rejected Netanyahu's December 4 offer of a state inquiry and judicial overhaul freeze in return for unity, and said he would bring a minority emergency government to a vote if needed. No coalition deal is reported signed by every source.",
     "watch": [
-      "Will UTJ's rabbis approve the Yashar draft framework after their Saturday night meetings, and will Shas be brought in?",
-      "Will Eisenkot request an extension to December 20, or notify Herzog by December 6 that he has formed a government?",
-      "Will all 21 Yashar MKs back an Eisenkot government amid reported reservations from Kahana, Cohen and others?",
-      "Will the six B'Yachad MKs and Lapid's MKs vote for an Eisenkot government, and what will Bennett do?"
+      "Will UTJ's rabbis approve the Yashar draft framework after Saturday night, and will Shas be brought in?",
+      "Will Eisenkot notify Herzog by December 6 that he can form a government, or request an extension to December 20?",
+      "Will all 21 Yashar MKs back an Eisenkot government amid reservations from Kahana, Cohen, Tropper and others?",
+      "Will the six B'Yachad MKs, Lapid's MKs and Ra'am vote for an Eisenkot government, and what will Bennett do?"
     ]
   },
   "parties": [
@@ -110,7 +110,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Holds the mandate, which runs to Dec 6; Eisenkot briefed Herzog on Dec 4 and was reported to be weighing an extension. Agreed coalition terms with Yisrael Beiteinu, the Democrats and B'Yachad; none is reported signed by every source. Awaits UTJ rabbis' response to a draft framework. At a tense Dec 3 faction meeting Speaker Kahana urged keeping unity with Likud on the table; the party says all 21 MKs will back the government."
+      "stance": "Holds the mandate, which runs to Dec 6; reports on Dec 5 said Eisenkot may declare he can form a government even without UTJ, or seek an extension. Agreed coalition terms with Yisrael Beiteinu, the Democrats and B'Yachad; none is reported signed by every source. Says it would bring a minority emergency government to a vote if needed. Kahana, Cohen, Tropper and Peretz have voiced reservations about the UTJ framework; the party says all 21 MKs will back the government."
     },
     {
       "id": "yb",
@@ -142,7 +142,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation and repeated the offer on Dec 2, saying unity could be reached within days; Eisenkot says the offer is insincere and that Netanyahu refused to discuss specifics when they met on Dec 1. Netanyahu called for a Dec 1 protest outside the Knesset against a government relying on Arab parties."
+      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation and on Dec 4 added a state inquiry headed by a mutually agreed judge and a freeze of the judicial overhaul; Eisenkot dismissed the offers as insincere. Netanyahu called for a Dec 1 protest outside the Knesset against a government relying on Arab parties."
     },
     {
       "id": "shas",
@@ -174,7 +174,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. Its MKs and Yashar's legal team reached a draft-law framework (reported terms include a Basic Law on Torah study, enlistment targets, and haredi control of the Finance and House committees). Goldknopf said the rabbis must decide; Degel HaTorah MKs are to present it to Rabbis Hirsch and Lando on Saturday night, Dec 5. Rabbi Yechiel Nadel reportedly withdrew from the talks on Dec 3. Says it will not abstain on a confidence vote. No deal signed."
+      "stance": "Declined to recommend anyone. Its MKs and Yashar's legal team reached a draft-law framework (reported terms include a Basic Law on Torah study, enlistment targets, and haredi control of the Finance and House committees). Says the rabbis' answer will not come before Saturday night, Dec 5, and may be delayed; monitoring of yeshiva attendance is the main reported dispute. Says it will not abstain on a confidence vote. No deal signed."
     },
     {
       "id": "rz",
@@ -1455,6 +1455,71 @@
         {
           "name": "Ynet",
           "url": "https://www.ynetnews.com/article/bk11ylc0jmg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-netanyahu-inquiry-offer-eisenkot-emergency-govt",
+      "date": "2026-12-04",
+      "title": "Netanyahu offers a state inquiry and overhaul freeze for unity; Eisenkot vows emergency government if needed",
+      "text": "On Friday Netanyahu offered, if a unity government is formed, a state commission of inquiry headed by a mutually agreed judge and a freeze of the judicial overhaul, and repeated his willingness to serve second in a rotation. Eisenkot dismissed the offer, said he hoped to bring good news in the coming days citing progress with UTJ, and said that if a broader government is not possible he would bring a minority national emergency government of his bloc to a Knesset vote.",
+      "tags": [
+        "unity",
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-utj-answer-delayed-yeshiva-monitoring",
+      "date": "2026-12-04",
+      "title": "UTJ says rabbis' answer will not come before Saturday night; yeshiva attendance monitoring is the main sticking point",
+      "text": "Ynet reported that UTJ's Yaakov Asher said no answer would come before Saturday night and that UTJ told Eisenkot's team a delay was possible. The main dispute is a mechanism to monitor attendance of registered full-time yeshiva students, which Yashar negotiators say is needed for the law to survive the High Court. Yashar MKs including Kahana, Chili Tropper and Elisaf Peretz criticized the framework, while some urged a quick swearing-in relying on Ra'am. The six B'Yachad MKs who broke with Bennett held talks Friday to finalize outstanding coalition agreements.",
+      "tags": [
+        "haredim",
+        "deal"
+      ],
+      "parties": [
+        "utj",
+        "yashar",
+        "together",
+        "raam"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/bjiyvxeeqg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-eisenkot-may-declare-without-utj",
+      "date": "2026-12-05",
+      "title": "Reports: Eisenkot may declare he can form a government before Sunday's deadline even without a UTJ deal",
+      "text": "Channel 12 reported that Eisenkot plans to formally declare on Saturday night or Sunday that he can form a government, even without a deal with UTJ, believing UTJ would still back the swearing-in. Channel 13 reported he was weighing an extension request and preferred to have the rabbis' approval first, with his and Liberman's associates hoping for it Saturday night or Sunday. The finance ministry is reportedly still under negotiation. No deal is reported signed.",
+      "tags": [
+        "mandate",
+        "haredim",
+        "deal"
+      ],
+      "parties": [
+        "yashar",
+        "utj",
+        "yb"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
         }
       ]
     }
