@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "checkedAt": "2026-12-05T13:05:00Z",
+  "updated": "2026-12-06",
+  "checkedAt": "2026-12-06T12:55:00Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -20,15 +20,18 @@
     "dem",
     "together"
   ],
-  "formallySigned": [],
+  "formallySigned": [
+    "yb",
+    "dem"
+  ],
   "status": {
-    "headline": "Eisenkot's mandate expires Sunday; reports say he may declare a government even without UTJ, or seek an extension",
-    "summary": "Eisenkot's mandate runs to Sunday, December 6, and President Herzog can extend it by up to 14 days; Channel 12 reported on December 5 that Eisenkot plans to declare on Saturday night or Sunday that he can form a government, even without UTJ, while Channel 13 said he was weighing an extension. UTJ's rabbis are to give their answer on the Yashar draft framework no earlier than Saturday night, with yeshiva attendance monitoring the main reported dispute. Eisenkot rejected Netanyahu's December 4 offer of a state inquiry and judicial overhaul freeze in return for unity, and said he would bring a minority emergency government to a vote if needed. No coalition deal is reported signed by every source.",
+    "headline": "Mandate expires tonight: Eisenkot expected to tell Herzog he can form a government, with UTJ still undecided",
+    "summary": "Eisenkot's mandate ends at midnight on Sunday, December 6, and Times of Israel reports he is expected to tell President Herzog later today that he has succeeded, relying on outside support from Arab parties and reportedly not seeking an extension. UTJ says key issues, including the status of Torah students, remain unresolved, and its rabbis have announced no decision; Eisenkot reportedly plans to keep talking with UTJ after a swearing-in, which would have to come within days of his notice. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats, while Jerusalem Post said on December 5 that deals with the six B'Yachad MKs who split from Bennett and with the haredi parties were still unsigned. Joint List chair Yousef Jabareen said the whole party backs the effort to replace Netanyahu.",
     "watch": [
-      "Will UTJ's rabbis approve the Yashar draft framework after Saturday night, and will Shas be brought in?",
-      "Will Eisenkot notify Herzog by December 6 that he can form a government, or request an extension to December 20?",
-      "Will all 21 Yashar MKs back an Eisenkot government amid reservations from Kahana, Cohen, Tropper and others?",
-      "Will the six B'Yachad MKs, Lapid's MKs and Ra'am vote for an Eisenkot government, and what will Bennett do?"
+      "Will Eisenkot formally notify Herzog before midnight on December 6, and when will the Knesset confidence vote be held?",
+      "Will UTJ's rabbis approve the conscription framework, and will Shas join?",
+      "Will the six B'Yachad MKs sign a deal with Yashar, and what will Bennett do?",
+      "Will the Joint List and Ra'am vote for or abstain on an Eisenkot government, and will all 21 Yashar MKs back it?"
     ]
   },
   "parties": [
@@ -46,7 +49,7 @@
         "bio": "Legal scholar and former Hadash MK who now heads the Joint List."
       },
       "about": "Alliance of Arab and Arab-Jewish parties: Hadash, Ta'al and Balad.",
-      "stance": "Recommended Eisenkot on Nov 5, putting him at 67. Says it will support him from outside the government, not join it. Ahmad Tibi accused Bennett on Dec 2 of opposing Eisenkot and using the Joint List as a pretext."
+      "stance": "Recommended Eisenkot on Nov 5, putting him at 67. Says it will support him from outside the government, not join it. Chair Yousef Jabareen said on Dec 5 the whole party backs the effort to replace Netanyahu, after reports that the Balad faction might vote against; the statement did not say whether that means voting yes or abstaining. Ahmad Tibi accused Bennett on Dec 2 of using the Joint List as a pretext."
     },
     {
       "id": "raam",
@@ -78,7 +81,7 @@
         "bio": "Former IDF deputy chief of staff. Took over Labor in 2024 and led its merger with Meretz into The Democrats."
       },
       "about": "Left-wing party formed by the merger of Labor and Meretz.",
-      "stance": "Recommended Eisenkot. Reached understandings with Yashar on Nov 26 to sign a coalition deal; reported terms give it Public Security, Labor and Welfare, Communications, and Culture and Sport."
+      "stance": "Recommended Eisenkot. Reached understandings with Yashar on Nov 26 to sign a coalition deal; Times of Israel and Al Jazeera report it as signed. Reported terms give it Public Security, Labor and Welfare, Communications, and Culture and Sport."
     },
     {
       "id": "together",
@@ -94,7 +97,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Recommended Eisenkot; a joint list of Bennett's party and Lapid's Yesh Atid (5 of 12 MKs). Yashar announced understandings with it on Dec 1; reports differ on whether it was signed. On Dec 2 Bennett ruled out backing a minority government relying on the Joint List. On Dec 3 six of his MKs said they would negotiate with Yashar independently and joined Lapid at a bloc leaders' meeting via MK Eitan Ginzburg; Bennett says he is staying. Lapid rules out sitting with Netanyahu."
+      "stance": "Recommended Eisenkot; a joint list of Bennett's party and Lapid's Yesh Atid (5 of 12 MKs). Yashar announced understandings with it on Dec 1. Bennett ruled out backing a minority government relying on the Joint List on Dec 2 and says he is staying in the Knesset. Six of his MKs, led on an interim basis by Eitan Ginzburg, are negotiating separately with Yashar; Jerusalem Post reported their deal unsigned on Dec 5. Lapid rules out sitting with Netanyahu."
     },
     {
       "id": "yashar",
@@ -110,7 +113,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Holds the mandate, which runs to Dec 6; reports on Dec 5 said Eisenkot may declare he can form a government even without UTJ, or seek an extension. Agreed coalition terms with Yisrael Beiteinu, the Democrats and B'Yachad; none is reported signed by every source. Says it would bring a minority emergency government to a vote if needed. Kahana, Cohen, Tropper and Peretz have voiced reservations about the UTJ framework; the party says all 21 MKs will back the government."
+      "stance": "Holds the mandate, which ends at midnight on Dec 6; Times of Israel reports Eisenkot is expected to tell Herzog later that day he has succeeded, even without a UTJ decision, and is reportedly not seeking an extension. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats; deals with the six B'Yachad MKs and haredi parties were unsigned on Dec 5. Says it would bring a national emergency government to a vote if needed."
     },
     {
       "id": "yb",
@@ -126,7 +129,7 @@
         "bio": "Founded Yisrael Beiteinu in 1999. Former defence minister and finance minister, and a long-time advocate of drafting haredi men."
       },
       "about": "Secular right-wing party with roots among immigrants from the former Soviet Union.",
-      "stance": "First party to agree to sign a coalition deal with Yashar (Nov 24); reported preliminary terms give it Defense, Justice and Aliyah and Integration, though Ynet reports the Aliyah post is going to former MK Alex Kushnir rather than MK Yulia Malinovsky. Liberman met Eisenkot on Dec 2 and urged Likud to replace Netanyahu and form a unity government. Ynet reports MKs Malinovsky and Sharabi face pressure not to back a minority government."
+      "stance": "First party to agree to sign a coalition deal with Yashar (Nov 24); Times of Israel and Al Jazeera report a signed deal. Reported terms give it Defense, Justice and Aliyah and Integration, though Ynet reports the Aliyah post is going to former MK Alex Kushnir rather than MK Yulia Malinovsky. Liberman met Eisenkot on Dec 2 and urged Likud to replace Netanyahu and form a unity government. Ynet reports MKs Malinovsky and Sharabi face pressure not to back a minority government."
     },
     {
       "id": "likud",
@@ -142,7 +145,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation and on Dec 4 added a state inquiry headed by a mutually agreed judge and a freeze of the judicial overhaul; Eisenkot dismissed the offers as insincere. Netanyahu called for a Dec 1 protest outside the Knesset against a government relying on Arab parties."
+      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation and on Dec 4 added a state inquiry headed by a mutually agreed judge and a freeze of the judicial overhaul; Eisenkot dismissed the offers as insincere. Channel 12 reported via Times of Israel that Netanyahu is pressing bloc MKs not to back an Eisenkot government."
     },
     {
       "id": "shas",
@@ -158,7 +161,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Recommended Netanyahu. Remains aligned with Netanyahu and has not held direct talks with Yashar; a Shas official reportedly said the Yashar-UTJ draft framework would not survive High Court scrutiny. N12 reported Degel HaTorah is exploring a plan to bring Shas into the government."
+      "stance": "Recommended Netanyahu. Remains aligned with Netanyahu and has not held direct talks with Yashar. Channel 12 reported via Times of Israel that Aryeh Deri said Shas has no reason to rush and may join eventually, leaving the work to Degel HaTorah. A Shas official reportedly said the Yashar-UTJ draft framework would not survive High Court scrutiny."
     },
     {
       "id": "utj",
@@ -174,7 +177,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. Its MKs and Yashar's legal team reached a draft-law framework (reported terms include a Basic Law on Torah study, enlistment targets, and haredi control of the Finance and House committees). Says the rabbis' answer will not come before Saturday night, Dec 5, and may be delayed; monitoring of yeshiva attendance is the main reported dispute. Says it will not abstain on a confidence vote. No deal signed."
+      "stance": "Declined to recommend anyone. Its MKs and Yashar's legal team reached a draft conscription and Torah-study framework, now with the rabbis. Chair Yaakov Asher met Rabbis Dov Lando and Moshe Hillel Hirsch on Dec 5; no decision announced. On Dec 6 UTJ said weighty issues, including the status of Torah students, are unresolved and portfolios not discussed. Reportedly wants Shas to back any deal. Says it will not abstain on a confidence vote. No deal signed."
     },
     {
       "id": "rz",
@@ -256,7 +259,7 @@
         "yb",
         "utj"
       ],
-      "note": "A minority government. Needs more yes than no votes, so Ra'am and others would have to abstain or vote yes. UTJ says it will not abstain; a Yashar-UTJ draft formula awaits UTJ rabbis' approval."
+      "note": "A minority government. Needs more yes than no votes, so Ra'am and others would have to abstain or vote yes. UTJ says it will not abstain and has no decision on a Yashar-UTJ draft formula; Times of Israel puts the bloc at 54 seats with UTJ and 47 without."
     }
   ],
   "timeline": [
@@ -1520,6 +1523,62 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-eisenkot-expected-to-notify-herzog-utj-unresolved",
+      "date": "2026-12-06",
+      "title": "Eisenkot expected to notify Herzog on mandate's last day; UTJ says key issues unresolved",
+      "text": "Times of Israel reported on Sunday that Eisenkot is expected to tell Herzog he has formed a government, a minority government relying on outside Arab-party support, and is reportedly not seeking an extension; he would then have until Wednesday to swear it in. UTJ said weighty issues, including the status of Torah students, are unresolved and that portfolios were not discussed; its rabbis announced no decision. Reported posts include Liran Avisar Ben Horin at Finance and Eitan Ginzburg at Health, per Times of Israel. No notice to Herzog had been reported at the time of checking.",
+      "tags": [
+        "mandate",
+        "haredim",
+        "deal"
+      ],
+      "parties": [
+        "yashar",
+        "utj",
+        "together",
+        "joint"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces"
+        },
+        {
+          "name": "Times of Israel liveblog",
+          "url": "https://www.timesofisrael.com/liveblog_entry/utj-says-key-issues-remain-unresolved-in-coalition-talks-ministerial-portfolios-not-yet-discussed"
+        },
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-liran-avisar-ben-horin-poised-to-become-israel-s-first-female-finance-minister"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-joint-list-backs-effort-byachad-split-talks",
+      "date": "2026-12-05",
+      "title": "Joint List chair says whole party backs effort to replace Netanyahu; breakaway B'Yachad MKs renegotiate",
+      "text": "Joint List chair Yousef Jabareen said the party is acting in coordination and agreement, after reports that Balad might vote against; the statement did not say whether it means voting yes or abstaining. Times of Israel reported the six B'Yachad MKs who split from Bennett are renegotiating their deal, reportedly dropping the Finance Ministry for more lower-level posts. Jerusalem Post said the final two deals, with them and with the haredi parties, were still unsigned. Eisenkot met Lapid on Saturday evening.",
+      "tags": [
+        "deal",
+        "knesset"
+      ],
+      "parties": [
+        "joint",
+        "together",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"
         }
       ]
     }
