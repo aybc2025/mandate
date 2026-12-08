@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "checkedAt": "2026-12-07T12:50:00Z",
+  "updated": "2026-12-08",
+  "checkedAt": "2026-12-08T12:51:00Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -25,13 +25,13 @@
     "dem"
   ],
   "status": {
-    "headline": "Eisenkot told Herzog he has formed a government; Knesset confidence vote expected from Thursday, with UTJ still undecided",
-    "summary": "Eisenkot told President Herzog on the evening of December 6 that he had formed a government, without requesting an extension. The Speaker's office received his formal notice on Monday, which starts a seven-day window for the Knesset confidence vote; Ynet puts the latest date at December 14 and Times of Israel and Channel 12 report no swearing-in before Thursday. Eisenkot's bloc has 47 seats and is reported to be relying on outside support from Ra'am and the Joint List (19 seats combined), while UTJ's rabbis have not decided and UTJ reportedly warned it would vote against if the government is sworn in before a deal. Shas and Likud have criticized the move, and Netanyahu remains caretaker prime minister until a new government is sworn in.",
+    "headline": "UTJ's leading Degel HaTorah rabbi clears the way for more talks with Eisenkot; no deal signed as confidence vote nears",
+    "summary": "On Tuesday Rabbi Dov Lando told UTJ chair Yaakov Asher to move forward in talks with Yashar, but no UTJ agreement is signed and the Agudat Yisrael side of the alliance is not fully on board. Aryeh Deri said Shas will not join an Eisenkot-led government. Yashar is reportedly aiming for a swearing-in on Thursday, and the Knesset must hold the confidence vote by December 14. Some lawmakers in Eisenkot's camp are reported ready to abstain, resign or vote against, and Netanyahu, who remains caretaker prime minister, urged them to vote no.",
     "watch": [
-      "Will UTJ's rabbis approve the conscription framework and join before the confidence vote, and will UTJ vote against if no deal is reached?",
-      "When will the Speaker schedule the confidence vote, and will it be held by December 14?",
-      "Will any Yashar MKs resign from the Knesset or vote against, and will Ra'am and the Joint List support the government as reported?",
-      "Will Likud, Shas or other opposition parties change their stance on joining or on a unity government?"
+      "Will UTJ sign before the confidence vote, and will the Agudat Yisrael side, including MK Meir Porush, go along?",
+      "Will the vote be held on Thursday, and how will MKs Elisaf Peretz and Sharon Sharabi and Naftali Bennett vote?",
+      "Will Chili Tropper or other Yashar MKs resign before the vote?",
+      "Will Ra'am and the Joint List support or abstain as the government needs?"
     ]
   },
   "parties": [
@@ -113,7 +113,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Eisenkot told Herzog on Dec 6 that he had formed a government and did not request an extension; the Speaker's office received his notice on Dec 7. He calls it an emergency government and says talks with haredi parties continue. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats; Jerusalem Post reported on Dec 6 that six B'Yachad MKs who left Bennett are joining Yashar. Some Yashar MKs reportedly are considering resigning or voting against."
+      "stance": "Eisenkot told Herzog on Dec 6 that he had formed a government and is reportedly aiming to swear it in on Thursday, Dec 10, while talks with UTJ continue. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats. Six B'Yachad MKs who left Bennett are joining Yashar. MK Elisaf Peretz is reportedly leaning toward voting against, and MK Chili Tropper was reported expected to resign."
     },
     {
       "id": "yb",
@@ -129,7 +129,7 @@
         "bio": "Founded Yisrael Beiteinu in 1999. Former defence minister and finance minister, and a long-time advocate of drafting haredi men."
       },
       "about": "Secular right-wing party with roots among immigrants from the former Soviet Union.",
-      "stance": "First party to agree to sign a coalition deal with Yashar (Nov 24); Times of Israel and Al Jazeera report a signed deal. Reported terms give it Defense, Justice and Aliyah and Integration, though Ynet reports the Aliyah post is going to former MK Alex Kushnir rather than MK Yulia Malinovsky. Liberman met Eisenkot on Dec 2 and urged Likud to replace Netanyahu and form a unity government. Ynet reports MKs Malinovsky and Sharabi face pressure not to back a minority government."
+      "stance": "First party to agree to sign a coalition deal with Yashar (Nov 24); Times of Israel and Al Jazeera report a signed deal. Reported terms give it Defense, Justice and Aliyah and Integration. Liberman met Eisenkot on Dec 2 and urged Likud to replace Netanyahu and form a unity government. Times of Israel reported on Dec 8, citing Channel 12, that MK Sharon Sharabi is expected to abstain in the confidence vote because he opposes relying on Ra'am."
     },
     {
       "id": "likud",
@@ -145,7 +145,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation and on Dec 4 added a state inquiry and a freeze of the judicial overhaul; Eisenkot dismissed the offers as insincere. After Eisenkot's Dec 6 announcement Likud said it would work to bring the government down if it relies on Arab parties, per JNS. Netanyahu remains caretaker prime minister."
+      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation, which Eisenkot dismissed as insincere. After the Dec 6 announcement Likud said it would work to bring the government down if it relies on Arab parties. On Dec 7 Netanyahu urged wavering lawmakers to vote against it rather than resign or abstain. He remains caretaker prime minister."
     },
     {
       "id": "shas",
@@ -161,7 +161,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Recommended Netanyahu. Remains aligned with Netanyahu and has not held direct talks with Yashar. Ynet reported that on Dec 7 Shas sharply criticized Eisenkot's announcement and called for a unity government instead. Earlier, Channel 12 reported via Times of Israel that Aryeh Deri said Shas has no reason to rush and may join eventually."
+      "stance": "Recommended Netanyahu. Times of Israel reported on Dec 8 that Aryeh Deri said Shas will not join an Eisenkot-led government and, per Hebrew reports, wants its Council of Torah Sages to formally rule out joining for now. On Dec 7 Shas sharply criticized Eisenkot's announcement and called for a unity government."
     },
     {
       "id": "utj",
@@ -177,7 +177,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone. Its MKs and Yashar's legal team reached a draft conscription and Torah-study framework, now with the rabbis, who had announced no decision as of Dec 7. On Dec 6 UTJ said weighty issues, including the status of Torah students, are unresolved. Channel 12 reported via Times of Israel that chair Yaakov Asher told Yashar UTJ would vote against a minority government sworn in before a deal and that he needs several more days for rabbinic approval. No deal signed."
+      "stance": "Declined to recommend anyone. On Dec 8 Degel HaTorah's Rabbi Dov Lando told chair Yaakov Asher to advance talks with Yashar; Rabbi Hirsch left the decision to him. The Gerrer Rebbe reportedly backs continuing, while Agudat Yisrael's council had not decided and MK Meir Porush's side objects, per Israel National News. A UTJ source told JNS it will not join unless its terms are met. Reported posts include Interior, Housing and the Finance Committee chair. No deal signed."
     },
     {
       "id": "rz",
@@ -234,7 +234,7 @@
         "joint",
         "raam"
       ],
-      "note": "The 67 who recommended Eisenkot. His bloc has 47 seats; per Times of Israel citing Channel 12 he plans a minority government with outside support from Ra'am and the Joint List (19 seats). Bennett rejects reliance on the Joint List; some Yashar MKs reportedly may resign or vote against."
+      "note": "The 67 who recommended Eisenkot. His bloc has 47 seats and would rely on Ra'am and the Joint List (19 seats) from outside. Bennett rejects reliance on the Joint List, and individual MKs in Yashar and Yisrael Beiteinu are reported ready to vote against or abstain."
     },
     {
       "id": "change-bloc-haredi-parties",
@@ -247,7 +247,7 @@
         "utj",
         "shas"
       ],
-      "note": "Exactly 61. Needs a deal on the draft that both Liberman and the haredim can live with; the Democrats would likely balk."
+      "note": "Exactly 61 on paper. Deri said on Dec 8 that Shas will not join an Eisenkot-led government; only UTJ is negotiating."
     },
     {
       "id": "change-bloc-utj",
@@ -259,7 +259,7 @@
         "yb",
         "utj"
       ],
-      "note": "A minority government. Needs more yes than no votes, so Ra'am and others would have to abstain or vote yes. UTJ's rabbis have not decided, and UTJ reportedly warned it would vote against if the government is sworn in before a deal. The bloc has 47 seats without UTJ."
+      "note": "A minority government, so it needs more yes than no votes and depends on Arab-party votes or abstentions. UTJ's leading Degel HaTorah rabbi cleared further talks on Dec 8, but no deal is signed and the Agudat Yisrael side is not fully on board."
     }
   ],
   "timeline": [
@@ -1639,6 +1639,84 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-netanyahu-urges-waverers-peretz-meets-eisenkot",
+      "date": "2026-12-07",
+      "title": "Netanyahu urges wavering MKs to vote against; Eisenkot meets Yashar MK weighing a no vote",
+      "text": "On Monday Netanyahu urged wavering lawmakers to vote against the planned government rather than resign or abstain. Eisenkot met Yashar MK Elisaf Peretz, who opposes the conscription concessions to UTJ and reliance on Arab parties and, per Channel 12, told him he intends to vote against; Peretz's office said he would decide after seeing what is put to a vote. MK Chili Tropper was reported expected to resign from the Knesset on Tuesday.",
+      "tags": [
+        "knesset",
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/sk5yfi4xql"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-utj-rabbi-lando-clears-way-for-talks",
+      "date": "2026-12-08",
+      "title": "UTJ's Rabbi Lando clears the way to advance a coalition deal with Eisenkot",
+      "text": "On Tuesday Degel HaTorah's Rabbi Dov Lando instructed UTJ chair Yaakov Asher to move forward in talks with Yashar, after Rabbi Moshe Hillel Hirsch left the decision to him. The Gerrer Rebbe reportedly also backs continuing, while Agudat Yisrael's council had not yet decided and MK Meir Porush's side objects. No agreement is signed; reported prospective posts include Interior, Housing and the Knesset Finance Committee chair.",
+      "tags": [
+        "haredim",
+        "deal"
+      ],
+      "parties": [
+        "utj",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/top-utj-rabbi-tells-party-to-advance-talks-with-eisenkot-paving-way-into-coalition"
+        },
+        {
+          "name": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/438129"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-shas-rules-out-joining-sharabi-abstention",
+      "date": "2026-12-08",
+      "title": "Deri says Shas will not join Eisenkot; Yisrael Beiteinu MK reportedly set to abstain",
+      "text": "Times of Israel reported on Tuesday that Aryeh Deri said Shas will not join an Eisenkot-led government and, per Hebrew reports, wants the party's Council of Torah Sages to formally rule it out for now. It also reported, citing Channel 12, that Yisrael Beiteinu MK Sharon Sharabi is expected to abstain in the confidence vote because he opposes relying on Ra'am. Yashar is aiming for a swearing-in on Thursday.",
+      "tags": [
+        "haredim",
+        "knesset"
+      ],
+      "parties": [
+        "shas",
+        "yb",
+        "raam",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/top-utj-rabbi-tells-party-to-advance-talks-with-eisenkot-paving-way-into-coalition"
+        },
+        {
+          "name": "Times of Israel liveblog",
+          "url": "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-sharabi-reportedly-set-to-abstain-in-confidence-vote-over-reliance-on-raam"
         }
       ]
     }
