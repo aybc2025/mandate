@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "checkedAt": "2026-12-08T12:51:00Z",
+  "updated": "2026-12-09",
+  "checkedAt": "2026-12-09T13:00:00Z",
   "phase": "mandate",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -25,12 +25,12 @@
     "dem"
   ],
   "status": {
-    "headline": "UTJ's leading Degel HaTorah rabbi clears the way for more talks with Eisenkot; no deal signed as confidence vote nears",
-    "summary": "On Tuesday Rabbi Dov Lando told UTJ chair Yaakov Asher to move forward in talks with Yashar, but no UTJ agreement is signed and the Agudat Yisrael side of the alliance is not fully on board. Aryeh Deri said Shas will not join an Eisenkot-led government. Yashar is reportedly aiming for a swearing-in on Thursday, and the Knesset must hold the confidence vote by December 14. Some lawmakers in Eisenkot's camp are reported ready to abstain, resign or vote against, and Netanyahu, who remains caretaker prime minister, urged them to vote no.",
+    "headline": "Knesset confidence vote on Eisenkot's government set for Thursday 2pm; UTJ talks continue with no deal signed",
+    "summary": "Speaker Matan Kahana has set the confidence vote for Thursday, December 10, at 2pm, ahead of the December 14 deadline. Al Jazeera puts Eisenkot's bloc at 47 seats, and the vote may come down to one member. Yashar MK Hili Tropper resigned on Tuesday. UTJ is still negotiating on military service with no signed deal reported, and Shas has said it will not join. Netanyahu, who remains caretaker prime minister, called a Knesset rally for Wednesday and urged lawmakers to vote no.",
     "watch": [
-      "Will UTJ sign before the confidence vote, and will the Agudat Yisrael side, including MK Meir Porush, go along?",
-      "Will the vote be held on Thursday, and how will MKs Elisaf Peretz and Sharon Sharabi and Naftali Bennett vote?",
-      "Will Chili Tropper or other Yashar MKs resign before the vote?",
+      "Will UTJ sign before the vote, and will the Agudat Yisrael side, including MK Meir Porush, go along?",
+      "How will MKs Elisaf Peretz and Shira Shapira, other Yashar MKs and Naftali Bennett vote on Thursday?",
+      "Who replaces Tropper in the Knesset, and will other Yashar MKs resign before the vote?",
       "Will Ra'am and the Joint List support or abstain as the government needs?"
     ]
   },
@@ -113,7 +113,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Eisenkot told Herzog on Dec 6 that he had formed a government and is reportedly aiming to swear it in on Thursday, Dec 10, while talks with UTJ continue. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats. Six B'Yachad MKs who left Bennett are joining Yashar. MK Elisaf Peretz is reportedly leaning toward voting against, and MK Chili Tropper was reported expected to resign."
+      "stance": "Eisenkot told Herzog on Dec 6 that he had formed a government and is reportedly aiming to swear it in on Thursday, Dec 10, while talks with UTJ continue. Times of Israel and Al Jazeera report signed deals with Yisrael Beiteinu and the Democrats. Six B'Yachad MKs who left Bennett are joining Yashar. MK Elisaf Peretz is reportedly leaning toward voting against, and MK Hili Tropper resigned from the Knesset on Dec 8, per Al Jazeera. The confidence vote is set for Thursday, Dec 10, at 2pm."
     },
     {
       "id": "yb",
@@ -145,7 +145,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation, which Eisenkot dismissed as insincere. After the Dec 6 announcement Likud said it would work to bring the government down if it relies on Arab parties. On Dec 7 Netanyahu urged wavering lawmakers to vote against it rather than resign or abstain. He remains caretaker prime minister."
+      "stance": "Calls for a 'national unity' government without Arab parties. Netanyahu offered Eisenkot the first turn as PM in a rotation, which Eisenkot dismissed as insincere. Likud said it would work to bring down a government relying on Arab parties. On Dec 7 Netanyahu urged wavering MKs to vote no, and on Dec 8 he called a Dec 9 Knesset rally. He remains caretaker PM."
     },
     {
       "id": "shas",
@@ -1717,6 +1717,51 @@
         {
           "name": "Times of Israel liveblog",
           "url": "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-sharabi-reportedly-set-to-abstain-in-confidence-vote-over-reliance-on-raam"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-tropper-resigns-knesset",
+      "date": "2026-12-08",
+      "title": "Yashar MK Hili Tropper resigns from the Knesset ahead of the confidence vote",
+      "text": "Al Jazeera, citing Ynet, reports that Tropper resigned on Tuesday, saying there was a gap between his commitment to Eisenkot and the commitments he made to the public. Eisenkot thanked him for a long partnership. Likud said Tropper had cleared the way for a replacement to support forming the government. The sources opened do not name the replacement.",
+      "tags": [
+        "knesset",
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-confidence-vote-set-thursday-2pm",
+      "date": "2026-12-09",
+      "title": "Knesset confidence vote on Eisenkot government set for Thursday; Netanyahu calls Knesset rally",
+      "text": "Per Israeli media cited by Al Jazeera, Speaker Matan Kahana scheduled the vote for Thursday, December 10, at 2pm, four days before the Monday deadline. Al Jazeera describes Eisenkot's bloc as 47 seats of the 61 needed and the vote as possibly decided by one member. UTJ talks on military service continue and no signed deal is reported. Netanyahu, still caretaker PM, urged supporters to rally at the Knesset on Wednesday and urged lawmakers to vote no. Defence Minister Israel Katz accused Eisenkot of rushing to prevent new US-Israeli strikes on Iran, which Eisenkot's camp denied.",
+      "tags": [
+        "knesset",
+        "mandate"
+      ],
+      "parties": [
+        "yashar",
+        "likud",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+        },
+        {
+          "name": "Al Jazeera (Dec 8)",
+          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
         }
       ]
     }
