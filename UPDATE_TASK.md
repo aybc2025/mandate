@@ -35,6 +35,7 @@ Prefer Times of Israel, Jerusalem Post, Haaretz, Ynet, Israel Hayom, Kan, Reuter
   - mandate passes to someone else → `"second-mandate"`, update `holder`, `partyId`, `start`, `deadline`, `extendedDeadline` (null if none)
   - 61 MKs nominate someone → `"knesset-nominee"`
   - government sworn in → `"government-formed"`; elections triggered → `"elections-called"`
+- `confidenceVote` (optional): starting positions for the vote simulator. While a vote is pending, move each group's `expected` (`for`/`abstain`/`against`) and `detail` to match the latest sources, and refresh `sources` and `note`. Group seats must total 120; set `split: true` only on large blocs. Delete the whole field once the vote has been held.
 - `scenarios`: adjust notes when paths change; add/remove only when clearly warranted (ids lowercase-hyphen).
 
 ## 4. Rules

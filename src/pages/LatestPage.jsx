@@ -3,6 +3,7 @@ import { useCountdown } from '../hooks/useCountdown'
 import { tally } from '../lib/seatMath'
 import { dealTiers } from '../lib/deals'
 import StatusBand from '../components/latest/StatusBand'
+import VoteLink from '../components/vote/VoteLink'
 import WatchList from '../components/latest/WatchList'
 import Hemicycle from '../components/hemicycle/Hemicycle'
 import TimelineEntry from '../components/timeline/TimelineEntry'
@@ -30,6 +31,7 @@ export default function LatestPage() {
           </Link>
         </p>
       </StatusBand>
+      <VoteLink data={data} />
       <WatchList items={data.status.watch} />
       <section aria-labelledby="recent" className="mx-auto max-w-6xl px-4 py-8 md:px-8">
         <h2 id="recent" className="font-display text-title font-bold">Latest developments</h2>

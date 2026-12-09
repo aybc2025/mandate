@@ -2,6 +2,7 @@ import { useOutletContext } from 'react-router-dom'
 import { useSelectedPath } from '../hooks/useSelectedPath'
 import Hemicycle from '../components/hemicycle/Hemicycle'
 import CoalitionBuilder from '../components/paths/CoalitionBuilder'
+import VoteLink from '../components/vote/VoteLink'
 import PathCard from '../components/paths/PathCard'
 
 export default function PathsPage() {
@@ -10,6 +11,7 @@ export default function PathsPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 md:px-8 md:py-10">
+      <VoteLink data={data} flush />
       <h1 className="font-display text-title font-bold">Paths to 61</h1>
       <p className="mt-1 text-muted">Tap a combination to light up its seats, or build your own below.</p>
       <div className="mt-5 grid gap-6 md:grid-cols-2 md:items-start">

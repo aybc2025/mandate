@@ -79,6 +79,27 @@ for (const sc of d.scenarios || []) {
   known(sc.parties, `scenario ${sc.id}`)
 }
 
+// confidenceVote (optional): starting positions for the vote simulator. Seats must total 120.
+if (d.confidenceVote !== undefined) {
+  const v = d.confidenceVote || {}
+  const VOTES = ['for', 'abstain', 'against']
+  if (!isDate(v.date) || !str(v.note, 300)) err('confidenceVote: date/note')
+  const gids = new Set()
+  let total = 0
+  for (const g of v.groups || []) {
+    const where = `confidenceVote group ${g.id}`
+    if (!/^[a-z-]+$/.test(g.id || '') || gids.has(g.id)) err(`${where}: bad or duplicate id`)
+    gids.add(g.id)
+    if (!str(g.label, 60) || !str(g.detail, 140)) err(`${where}: label/detail`)
+    if (!Number.isInteger(g.seats) || g.seats < 1) err(`${where}: seats must be a positive integer`)
+    if (!VOTES.includes(g.expected)) err(`${where}: expected must be ${VOTES.join('/')}`)
+    total += g.seats || 0
+  }
+  if (total !== 120) err(`confidenceVote seats sum to ${total}, not 120`)
+  if (!Array.isArray(v.sources) || !v.sources.length) err('confidenceVote: needs at least one source')
+  for (const src of v.sources || []) if (!str(src.name, 60) || !httpsUrl(src.url)) err('confidenceVote: source needs a name and an https URL')
+}
+
 const tids = new Set()
 const today = new Date(Date.now() + 2 * 864e5).toISOString().slice(0, 10)
 for (const t of d.timeline || []) {

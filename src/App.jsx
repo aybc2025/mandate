@@ -5,6 +5,7 @@ import LoadState from './components/common/LoadState'
 import LatestPage from './pages/LatestPage'
 import PathsPage from './pages/PathsPage'
 import TimelinePage from './pages/TimelinePage'
+import VotePage from './pages/VotePage'
 import SystemPage from './pages/SystemPage'
 import PartiesPage from './pages/PartiesPage'
 
@@ -18,6 +19,7 @@ export default function App() {
           <>
             <Route index element={<LatestPage />} />
             <Route path="paths" element={<PathsPage />} />
+            <Route path="vote" element={<VotePage />} />
             <Route path="timeline" element={<TimelinePage />} />
             <Route path="system" element={<SystemPage />} />
             <Route path="parties" element={<PartiesPage />} />
