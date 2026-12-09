@@ -50,6 +50,7 @@ If a secret is ever committed: stop, tell the owner to rotate it first, then cle
 ## Intentional decisions — do not revert without asking
 - **English UI, LTR** (owner asked for English; overrides the Hebrew default). Hebrew party names appear only in the party sheet.
 - **No DB/Firebase/Netlify**: a git commit is the database; history is the audit trail.
+- **Confidence-vote simulator** (`#/vote`) is data-driven from the optional `confidenceVote` field. It passes on more yes than no votes (not 61), is linked from Latest and Paths rather than added to the tabs, and disappears when the field is removed or the phase is final.
 - **Seat totals are computed**, never stored in JSON.
 - **Deal status has two tiers**: `signed` = signed or agreed to sign; `formallySigned` (⊆ `signed`, holder implied) = actually signed. Chart draws agreed-to-sign seats as rings (shape, not just colour); `src/lib/deals.js` is the single split.
 - **coalition.json is network-first** in the service worker and excluded from precache — it changes daily.

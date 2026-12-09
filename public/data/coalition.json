@@ -34,6 +34,102 @@
       "Will Ra'am and the Joint List support or abstain as the government needs?"
     ]
   },
+  "confidenceVote": {
+    "date": "2026-12-10",
+    "note": "Starting positions follow reports from Dec 9 and are not a prediction. Where a lawmaker is reported undecided, the starting choice is abstain.",
+    "groups": [
+      {
+        "id": "bloc",
+        "label": "Rest of Eisenkot’s bloc",
+        "detail": "Yashar (with the six who left Bennett), Yesh Atid, The Democrats, Yisrael Beiteinu",
+        "seats": 44,
+        "expected": "for",
+        "split": true
+      },
+      {
+        "id": "raam",
+        "label": "Ra’am",
+        "detail": "Expected to vote yes",
+        "seats": 8,
+        "expected": "for"
+      },
+      {
+        "id": "utj",
+        "label": "UTJ",
+        "detail": "Signed a coalition deal on Dec 9",
+        "seats": 5,
+        "expected": "for"
+      },
+      {
+        "id": "porush-stark",
+        "label": "Porush and Stark (UTJ)",
+        "detail": "Left out of the deal; reported to support or abstain",
+        "seats": 2,
+        "expected": "abstain"
+      },
+      {
+        "id": "joint",
+        "label": "Joint List",
+        "detail": "Expected to abstain; reported able to vote yes if needed",
+        "seats": 11,
+        "expected": "abstain"
+      },
+      {
+        "id": "peretz",
+        "label": "Elyasaf Peretz (Yashar)",
+        "detail": "Reportedly told Eisenkot he will vote no",
+        "seats": 1,
+        "expected": "against"
+      },
+      {
+        "id": "shapira",
+        "label": "Shira Shapira (Yashar)",
+        "detail": "Has expressed reservations",
+        "seats": 1,
+        "expected": "for"
+      },
+      {
+        "id": "sharabi",
+        "label": "Sharon Sharabi (Yisrael Beiteinu)",
+        "detail": "Vote reported unclear",
+        "seats": 1,
+        "expected": "abstain"
+      },
+      {
+        "id": "bennett",
+        "label": "Naftali Bennett",
+        "detail": "Undecided between abstaining and voting no",
+        "seats": 1,
+        "expected": "abstain"
+      },
+      {
+        "id": "opposition",
+        "label": "Netanyahu’s bloc",
+        "detail": "Likud, Shas, Religious Zionism, Otzma Yehudit",
+        "seats": 46,
+        "expected": "against",
+        "split": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-reportedly-tells-eisenkot-hell-vote-against-government/"
+      },
+      {
+        "name": "Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/article-917592"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/analysis/israel-can-eisenkot-oust-netanyahu-thursdays-knesset-vote"
+      },
+      {
+        "name": "The Jewish Chronicle",
+        "url": "https://www.thejc.com/news/israel/eisenkot-still-without-charedi-coalition-deal-on-eve-of-confidence-vote-x0hlnnif"
+      }
+    ]
+  },
   "parties": [
     {
       "id": "joint",
