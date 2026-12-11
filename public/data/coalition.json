@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
-  "checkedAt": "2026-12-10T12:52:51Z",
-  "phase": "mandate",
+  "updated": "2026-12-11",
+  "checkedAt": "2026-12-11T12:58:14Z",
+  "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
     "partyId": "yashar",
@@ -28,123 +28,13 @@
     "utj"
   ],
   "status": {
-    "headline": "Knesset set to vote on Eisenkot's government Thursday evening; UTJ has signed, Bennett to vote against",
-    "summary": "UTJ signed a coalition agreement with Yashar on Wednesday, and Eisenkot's agreements have been filed with the Knesset. The confidence session is set for Thursday at 5.30pm Israel time, with the vote expected no earlier than 8pm; as of Thursday afternoon it had not been held. Times of Israel reports the government is not in jeopardy despite some lawmakers opposing or wavering, with Ra'am expected to vote yes and the Joint List to abstain. Netanyahu remains caretaker prime minister until a new government is sworn in.",
+    "headline": "Eisenkot sworn in as prime minister after a 58–50 vote; Netanyahu moves to the opposition",
+    "summary": "The Knesset approved Gadi Eisenkot's government on Thursday, December 10, by 58 votes to 50, with the Joint List's 11 members abstaining and one Likud MK absent. Ra'am voted for it from outside the coalition of Yashar, Yesh Atid, The Democrats, Yisrael Beiteinu and UTJ; Bennett, two UTJ MKs, one Yashar MK and one Yisrael Beiteinu MK voted against. Ministers began taking over their offices on Friday, and a handover meeting between Netanyahu and Eisenkot had started in the early afternoon. Netanyahu has vowed to topple the government and called a protest in Tel Aviv for Saturday night.",
     "watch": [
-      "Does the government win the confidence vote, and by what margin?",
-      "How will MKs Meir Porush, Sharon Sharabi, Kamil Abu Rukun and Shira Shapira vote?",
-      "Will Yashar and UTJ complete a supplementary agreement within 10 days of a swearing-in?",
-      "Will Ra'am, which has no reported coalition agreement, reach one after the vote?"
-    ]
-  },
-  "confidenceVote": {
-    "date": "2026-12-10",
-    "note": "Starting positions follow reports from Dec 10, before the vote, and are not a prediction. Where a lawmaker is reported undecided, the starting choice is abstain.",
-    "groups": [
-      {
-        "id": "bloc",
-        "label": "Rest of Eisenkot’s bloc",
-        "detail": "Yashar (with the six who left Bennett), Yesh Atid, The Democrats, Yisrael Beiteinu",
-        "seats": 43,
-        "expected": "for",
-        "split": true
-      },
-      {
-        "id": "raam",
-        "label": "Ra’am",
-        "detail": "Expected to vote yes",
-        "seats": 8,
-        "expected": "for"
-      },
-      {
-        "id": "utj",
-        "label": "UTJ",
-        "detail": "Signed a coalition deal on Dec 9",
-        "seats": 5,
-        "expected": "for"
-      },
-      {
-        "id": "porush",
-        "label": "Meir Porush (UTJ)",
-        "detail": "Did not approve the deal; reported undecided",
-        "seats": 1,
-        "expected": "abstain"
-      },
-      {
-        "id": "stark",
-        "label": "Eliakim Stark (UTJ)",
-        "detail": "Reportedly told by his rabbi to vote no",
-        "seats": 1,
-        "expected": "against"
-      },
-      {
-        "id": "joint",
-        "label": "Joint List",
-        "detail": "Expected to abstain",
-        "seats": 11,
-        "expected": "abstain"
-      },
-      {
-        "id": "peretz",
-        "label": "Elyasaf Peretz (Yashar)",
-        "detail": "Reportedly told Eisenkot he will vote no",
-        "seats": 1,
-        "expected": "against"
-      },
-      {
-        "id": "abu-rukun",
-        "label": "Kamil Abu Rukun (Yashar)",
-        "detail": "Reportedly intends to abstain",
-        "seats": 1,
-        "expected": "abstain"
-      },
-      {
-        "id": "shapira",
-        "label": "Shira Shapira (Yashar)",
-        "detail": "Has expressed reservations",
-        "seats": 1,
-        "expected": "for"
-      },
-      {
-        "id": "sharabi",
-        "label": "Sharon Sharabi (Yisrael Beiteinu)",
-        "detail": "Reportedly leaning toward abstaining",
-        "seats": 1,
-        "expected": "abstain"
-      },
-      {
-        "id": "bennett",
-        "label": "Naftali Bennett",
-        "detail": "Said on Dec 10 he will vote against",
-        "seats": 1,
-        "expected": "against"
-      },
-      {
-        "id": "opposition",
-        "label": "Netanyahu’s bloc",
-        "detail": "Likud, Shas, Religious Zionism, Otzma Yehudit",
-        "seats": 46,
-        "expected": "against",
-        "split": true
-      }
-    ],
-    "sources": [
-      {
-        "name": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-looks-to-consolidate-support-among-final-undecideds-though-government-not-in-jeopardy/"
-      },
-      {
-        "name": "Jerusalem Post",
-        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701"
-      },
-      {
-        "name": "Ynet",
-        "url": "https://www.ynetnews.com/article/b1xifgogme"
-      },
-      {
-        "name": "Times of Israel",
-        "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
-      }
+      "Will Shas join and take the Interior and Religious Services posts reportedly held open for it?",
+      "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
+      "Will the government set up an October 7 state commission of inquiry in its first week, as Eisenkot said?",
+      "How will a government approved with fewer than 61 votes manage Knesset votes and the next budget?"
     ]
   },
   "parties": [
@@ -162,7 +52,7 @@
         "bio": "Legal scholar and former Hadash MK who now heads the Joint List."
       },
       "about": "Alliance of Arab and Arab-Jewish parties: Hadash, Ta'al and Balad.",
-      "stance": "Recommended Eisenkot on Nov 5. Says it will support him from outside the government, not join it. Chair Yousef Jabareen said on Dec 5 the whole party backs the effort to replace Netanyahu. Expected to abstain in the Dec 10 confidence vote; Jerusalem Post reports Hadash and Ta'al may support or abstain and Balad will not vote against."
+      "stance": "Recommended Eisenkot and stayed outside the government. Its 11 MKs abstained in the Dec 10 confidence vote, which passed 58–50."
     },
     {
       "id": "raam",
@@ -178,7 +68,7 @@
         "bio": "Led Ra'am into the 2021 Bennett–Lapid government, the first time an Arab party joined an Israeli coalition."
       },
       "about": "Islamist-conservative party rooted in the southern branch of the Islamic Movement.",
-      "stance": "Recommended Eisenkot. Says it will vote for an Eisenkot government even without a formal coalition agreement, and is expected to vote yes on Dec 10. No coalition agreement with it has been reported."
+      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10, supporting it from outside. No coalition agreement or government post for it has been reported."
     },
     {
       "id": "dem",
@@ -194,7 +84,7 @@
         "bio": "Former IDF deputy chief of staff. Took over Labor in 2024 and led its merger with Meretz into The Democrats."
       },
       "about": "Left-wing party formed by the merger of Labor and Meretz.",
-      "stance": "Recommended Eisenkot. Reached understandings with Yashar on Nov 26; its coalition agreement is reported signed and was filed with the Knesset on Dec 9. Terms reported by Ynet give it National Security, Labor and Welfare, Culture and Sports, and Communications."
+      "stance": "In the government sworn in on Dec 10 under its signed coalition agreement. Yair Golan is National Security Minister and a deputy prime minister, and the party also holds the Labor and Welfare, Culture and Sports, and Communications ministries."
     },
     {
       "id": "together",
@@ -210,7 +100,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "A joint list of Bennett's party and Lapid's Yesh Atid (5 of 12 MKs). Jerusalem Post reports a signed agreement with Yashar by the B'Yachad and Yesh Atid factions. Six of Bennett's MKs broke away to back Eisenkot. Bennett said on Dec 10 he will vote against the government over its haredi draft and funding terms, and will stay in the Knesset."
+      "stance": "Yesh Atid is in the government, with Yair Lapid as Foreign Minister. Bennett voted against it on Dec 10, objecting to its haredi draft and funding terms and reliance on Arab parties, and said he will stay in the Knesset. Six of Bennett's MKs had earlier broken away to back Eisenkot."
     },
     {
       "id": "yashar",
@@ -222,11 +112,11 @@
       "leader": {
         "name": "Gadi Eisenkot",
         "initials": "GE",
-        "role": "Yashar leader, holds the mandate",
+        "role": "Yashar leader, prime minister",
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Eisenkot told Herzog on Dec 6 he had formed a government and filed coalition agreements with the Knesset on Dec 9. The confidence vote is due on the evening of Dec 10. MK Elyasaf Peretz is reportedly set to vote no and MK Kamil Abu Rukun to abstain. MK Hili Tropper resigned; Nir Hagbi, expected to back the government, is due to take his seat."
+      "stance": "Eisenkot was sworn in as prime minister on Dec 10 after a 58–50 confidence vote and also holds the Interior portfolio. MK Elyasaf Peretz voted against. Eisenkot said a state commission of inquiry into October 7 will be set up within the first week."
     },
     {
       "id": "yb",
@@ -242,7 +132,7 @@
         "bio": "Founded Yisrael Beiteinu in 1999. Former defence minister and finance minister, and a long-time advocate of drafting haredi men."
       },
       "about": "Secular right-wing party with roots among immigrants from the former Soviet Union.",
-      "stance": "First party to agree to sign with Yashar (Nov 24); its coalition agreement is reported signed and was filed on Dec 9. Per Ynet it gets Defense (also acting PM), Justice, and Aliyah and Integration. MK Sharon Sharabi reportedly leans toward abstaining in the confidence vote because he opposes relying on Ra'am."
+      "stance": "In the government under its signed coalition agreement: Avigdor Liberman is Defense Minister and acting prime minister, and Oded Forer is Justice Minister. MK Sharon Sharabi voted against the government on Dec 10."
     },
     {
       "id": "likud",
@@ -254,11 +144,11 @@
       "leader": {
         "name": "Benjamin Netanyahu",
         "initials": "BN",
-        "role": "Likud leader, caretaker prime minister",
-        "bio": "Israel's longest-serving prime minister (1996–99, 2009–21, and since December 2022). On trial in three corruption cases, which he denies."
+        "role": "Likud leader, leader of the opposition",
+        "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "Called for a 'national unity' government without Arab parties; Eisenkot dismissed Netanyahu's rotation offer as insincere. Netanyahu urged wavering MKs to vote no and on Dec 9 sent a recorded message to a protest at the Knesset. He remains caretaker PM until a new government is sworn in. Jerusalem Post reports Likud plans a constructive no-confidence motion."
+      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government and return to power, and called supporters to a Tel Aviv protest on Dec 12. MK Nir Barkat urged him to step down as party leader to allow a unity government and was absent from the vote."
     },
     {
       "id": "shas",
@@ -274,7 +164,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Recommended Netanyahu. Times of Israel reported on Dec 8 that Aryeh Deri said Shas will not join an Eisenkot-led government and, per Hebrew reports, wants its Council of Torah Sages to formally rule out joining for now. On Dec 7 Shas sharply criticized Eisenkot's announcement and called for a unity government."
+      "stance": "Not in the government sworn in on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios so they can go to Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government."
     },
     {
       "id": "utj",
@@ -290,7 +180,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Declined to recommend anyone, then signed a coalition agreement with Yashar on Dec 9, with chair Yaakov Asher signing. It provides for a Basic Law on service within 90 days. MKs Meir Porush and Eliakim Stark did not approve it: Stark was reportedly told by his rabbi to vote no, and Porush was undecided on Dec 10."
+      "stance": "Joined the government under the agreement signed on Dec 9, which provides for a Basic Law on service within 90 days. Five of its seven MKs voted for the government on Dec 10; Meir Porush and Eliakim Stark voted against. Times of Israel lists Housing for the party and a deputy interior minister post for Yaakov Asher."
     },
     {
       "id": "rz",
@@ -303,10 +193,10 @@
         "name": "Bezalel Smotrich",
         "initials": "BS",
         "role": "Religious Zionism leader",
-        "bio": "Finance minister in the outgoing government, also responsible for civil affairs in the West Bank."
+        "bio": "Finance minister in the 2022–26 government, also responsible for civil affairs in the West Bank."
       },
       "about": "Pro-settlement religious-nationalist list, running with Zehut.",
-      "stance": "Recommended Netanyahu. Eisenkot has signalled he may also hold talks with it."
+      "stance": "Recommended Netanyahu and is in opposition. Israel Hayom reports Smotrich is holding no handover ceremony, offered an orderly transfer, and called the government illegitimate because it relies on Arab parties."
     },
     {
       "id": "otzma",
@@ -319,10 +209,10 @@
         "name": "Itamar Ben-Gvir",
         "initials": "IB",
         "role": "Otzma Yehudit leader",
-        "bio": "National security minister in the outgoing government. A lawyer and long-time far-right activist."
+        "bio": "National security minister in the 2022–26 government. A lawyer and long-time far-right activist."
       },
       "about": "Far-right party.",
-      "stance": "Recommended Netanyahu. Opposed to any government that relies on Arab parties."
+      "stance": "Recommended Netanyahu and is in opposition. Opposed to any government that relies on Arab parties. Ben-Gvir held his own farewell without his successor, Yair Golan."
     }
   ],
   "scenarios": [
@@ -334,7 +224,7 @@
         "likud",
         "together"
       ],
-      "note": "One seat short on these three alone. Stuck on who leads and on a rotation deal; Bennett won't sit under Netanyahu, Lapid is wary of Netanyahu at all."
+      "note": "Not the government formed: Eisenkot's took office on Dec 10 without Likud. One seat short on these three alone. Likud MK Nir Barkat has urged Netanyahu to step down as party leader to enable a unity government."
     },
     {
       "id": "change-bloc-arab-outside-support",
@@ -347,7 +237,7 @@
         "joint",
         "raam"
       ],
-      "note": "The 67 who recommended Eisenkot. For the Dec 10 vote, Ra'am is expected to vote yes and the Joint List to abstain, both from outside the government. Bennett has said he will vote against."
+      "note": "The 67 who recommended Eisenkot. On Dec 10 Ra'am voted for the government and the Joint List abstained, both from outside it. Bennett voted against."
     },
     {
       "id": "change-bloc-haredi-parties",
@@ -360,7 +250,7 @@
         "utj",
         "shas"
       ],
-      "note": "Exactly 61 on paper. UTJ signed on Dec 9; Deri said on Dec 8 that Shas will not join an Eisenkot-led government."
+      "note": "Exactly 61 on paper. UTJ is in the government; Interior and Religious Services are reportedly held open for Shas, whose leader said on Dec 8 it will not join."
     },
     {
       "id": "change-bloc-utj",
@@ -372,7 +262,7 @@
         "yb",
         "utj"
       ],
-      "note": "The coalition going to the Dec 10 confidence vote. UTJ signed on Dec 9, though two of its MKs did not approve. It is a minority government relying on Ra'am's votes, with the Joint List expected to abstain."
+      "note": "The coalition sworn in on Dec 10. It won the confidence vote 58–50 with Ra'am's support and the Joint List abstaining; five of its own MKs, including Bennett, voted against."
     }
   ],
   "timeline": [
@@ -1957,6 +1847,86 @@
       ]
     },
     {
+      "id": "2026-12-10-knesset-approves-eisenkot-government",
+      "date": "2026-12-10",
+      "title": "Knesset approves Eisenkot government 58–50, ending Netanyahu's tenure",
+      "text": "Eisenkot became prime minister after the confidence vote passed with Ra'am's support. The Joint List's 11 members abstained and Likud's Nir Barkat was absent. Bennett, Yashar's Elyasaf Peretz, Yisrael Beiteinu's Sharon Sharabi and UTJ's Meir Porush and Eliakim Stark voted against.",
+      "tags": [
+        "knesset",
+        "results"
+      ],
+      "parties": [
+        "yashar",
+        "raam",
+        "joint",
+        "together",
+        "utj",
+        "yb",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/bjvnwi00lql"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-new-cabinet-sworn-in",
+      "date": "2026-12-10",
+      "title": "New cabinet sworn in; Liberman gets Defense, Lapid Foreign Affairs, Golan National Security",
+      "text": "Ministers were sworn in after the vote. Liran Avisar Ben Horin takes Finance, the first woman in the post, and Oded Forer takes Justice. Times of Israel reports that Eisenkot is also holding Interior and Religious Services so they can be handed to Shas if it decides to join.",
+      "tags": [
+        "deal",
+        "knesset"
+      ],
+      "parties": [
+        "yashar",
+        "yb",
+        "together",
+        "dem",
+        "utj",
+        "shas"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+        },
+        {
+          "name": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-11-israels-eisenkot-ousts-netanyahu-takes-power-with-fragile-new-government/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-barkat-urges-netanyahu-to-step-down",
+      "date": "2026-12-10",
+      "title": "Likud's Barkat urges Netanyahu to step down as party leader to allow a unity government",
+      "text": "At a Likud faction meeting before the vote, Nir Barkat said Netanyahu should resign the party leadership so a unity government could be formed, drawing sharp responses from others in the party. The Jerusalem Post described it as the first such public call by a Likud MK.",
+      "tags": [
+        "strategy",
+        "unity"
+      ],
+      "parties": [
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917792"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-bennett-to-vote-against",
       "date": "2026-12-10",
       "title": "Bennett says he will vote against the Eisenkot government",
@@ -2007,6 +1977,58 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-handover-meeting-and-first-day",
+      "date": "2026-12-11",
+      "title": "Ministers take over their offices as Netanyahu and Eisenkot begin a handover meeting",
+      "text": "The handover meeting at the Prime Minister's Office began in the early afternoon, with no formal ceremony planned. Eisenkot named Kobi Hever as director-general of his office and Yarden Ben Yosef as cabinet secretary. Several outgoing ministers are not holding handover ceremonies with their successors.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud",
+        "yb",
+        "rz",
+        "otzma"
+      ],
+      "sources": [
+        {
+          "name": "Channel 13 (Hebrew)",
+          "url": "https://13tv.co.il/item/news/politics/politics/netanyahu-4-905512377/"
+        },
+        {
+          "name": "Ynet (Hebrew)",
+          "url": "https://www.ynet.co.il/news/article/rkojivtgqg"
+        },
+        {
+          "name": "Israel Hayom (Hebrew)",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22044734"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-netanyahu-calls-saturday-protest",
+      "date": "2026-12-11",
+      "title": "Netanyahu, now in opposition, calls a Saturday night protest in Tel Aviv",
+      "text": "Netanyahu called on supporters to demonstrate at Kaplan in Tel Aviv on Saturday night. In a Channel 14 interview after leaving office, he said the road back to power would not be long and that he would attend the protest.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-tells-supporters-to-attend-protest-saturday-night-to-save-our-country/"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-in-first-interview-as-opposition-leader-says-hed-support-eisenkot-striking-iran"
         }
       ]
     }
