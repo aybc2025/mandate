@@ -2032,5 +2032,291 @@
         }
       ]
     }
-  ]
+  ],
+  "voteResult": {
+    "date": "2026-12-10",
+    "parties": {
+      "joint": {
+        "for": 0,
+        "against": 0,
+        "abstain": 11,
+        "absent": 0
+      },
+      "raam": {
+        "for": 8,
+        "against": 0,
+        "abstain": 0,
+        "absent": 0
+      },
+      "dem": {
+        "for": 8,
+        "against": 0,
+        "abstain": 0,
+        "absent": 0
+      },
+      "together": {
+        "for": 11,
+        "against": 1,
+        "abstain": 0,
+        "absent": 0
+      },
+      "yashar": {
+        "for": 20,
+        "against": 1,
+        "abstain": 0,
+        "absent": 0
+      },
+      "yb": {
+        "for": 6,
+        "against": 1,
+        "abstain": 0,
+        "absent": 0
+      },
+      "likud": {
+        "for": 0,
+        "against": 26,
+        "abstain": 0,
+        "absent": 1
+      },
+      "shas": {
+        "for": 0,
+        "against": 6,
+        "abstain": 0,
+        "absent": 0
+      },
+      "utj": {
+        "for": 5,
+        "against": 2,
+        "abstain": 0,
+        "absent": 0
+      },
+      "rz": {
+        "for": 0,
+        "against": 6,
+        "abstain": 0,
+        "absent": 0
+      },
+      "otzma": {
+        "for": 0,
+        "against": 7,
+        "abstain": 0,
+        "absent": 0
+      }
+    },
+    "named": [
+      {
+        "name": "Naftali Bennett",
+        "partyId": "together",
+        "vote": "against",
+        "note": "Objected to the haredi draft and funding terms and reliance on Arab parties."
+      },
+      {
+        "name": "Elyasaf Peretz",
+        "partyId": "yashar",
+        "vote": "against"
+      },
+      {
+        "name": "Sharon Sharabi",
+        "partyId": "yb",
+        "vote": "against"
+      },
+      {
+        "name": "Meir Porush",
+        "partyId": "utj",
+        "vote": "against",
+        "note": "Had been listed for a cabinet post; not sworn in."
+      },
+      {
+        "name": "Eliakim Stark",
+        "partyId": "utj",
+        "vote": "against",
+        "note": "Instructed by the Belz Hasidic leader; lost a promised cabinet post."
+      },
+      {
+        "name": "Nir Barkat",
+        "partyId": "likud",
+        "vote": "absent",
+        "note": "Had urged Netanyahu to step down as party leader."
+      }
+    ],
+    "note": "Bennett, Peretz and Sharabi opposed the haredi draft concessions or the reliance on Arab parties.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+      },
+      {
+        "name": "Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
+      },
+      {
+        "name": "Ynet",
+        "url": "https://www.ynetnews.com/article/sjzuzv00eml"
+      }
+    ]
+  },
+  "cabinet": {
+    "asOf": "2026-12-11",
+    "office": [
+      {
+        "name": "Gadi Eisenkot",
+        "role": "Prime Minister"
+      },
+      {
+        "name": "Yoram Cohen",
+        "role": "Deputy PM and Minister in the Prime Minister's Office"
+      },
+      {
+        "name": "Kobi Hever",
+        "role": "Director-General of the Prime Minister's Office"
+      },
+      {
+        "name": "Yarden Ben Yosef",
+        "role": "Cabinet Secretary"
+      }
+    ],
+    "ministers": [
+      {
+        "name": "Gadi Eisenkot",
+        "partyId": "yashar",
+        "role": "Prime Minister; Interior; Religious Services"
+      },
+      {
+        "name": "Avigdor Liberman",
+        "partyId": "yb",
+        "role": "Defense; acting Prime Minister"
+      },
+      {
+        "name": "Yair Golan",
+        "partyId": "dem",
+        "role": "National (internal) Security; deputy PM"
+      },
+      {
+        "name": "Yoram Cohen",
+        "partyId": "yashar",
+        "role": "Prime Minister's Office; deputy PM"
+      },
+      {
+        "name": "Yair Lapid",
+        "partyId": "together",
+        "role": "Foreign Affairs",
+        "faction": "Yesh Atid"
+      },
+      {
+        "name": "Liran Avisar Ben Horin",
+        "partyId": "yashar",
+        "role": "Finance"
+      },
+      {
+        "name": "Oded Forer",
+        "partyId": "yb",
+        "role": "Justice"
+      },
+      {
+        "name": "Adi Altschuler",
+        "partyId": "yashar",
+        "role": "Education"
+      },
+      {
+        "name": "Shaul Meridor",
+        "partyId": "yashar",
+        "role": "Economy and Industry"
+      },
+      {
+        "name": "Orit Farkash-Hacohen",
+        "partyId": "yashar",
+        "role": "Energy and Infrastructure"
+      },
+      {
+        "name": "Yitzhak Goldknopf",
+        "partyId": "utj",
+        "role": "Construction and Housing"
+      },
+      {
+        "name": "Eitan Ginzburg",
+        "partyId": "yashar",
+        "role": "Health"
+      },
+      {
+        "name": "Keren Terner",
+        "partyId": "yashar",
+        "role": "Transportation and Road Safety"
+      },
+      {
+        "name": "Naama Lazimi",
+        "partyId": "dem",
+        "role": "Labor and Welfare"
+      },
+      {
+        "name": "Noam Tibon",
+        "partyId": "together",
+        "role": "Environmental Protection",
+        "faction": "Yesh Atid"
+      },
+      {
+        "name": "Tair Ifergan",
+        "partyId": "yashar",
+        "role": "Innovation, Science and Technology"
+      },
+      {
+        "name": "Alex Kushnir",
+        "partyId": "yb",
+        "role": "Population, Aliyah and Integration"
+      },
+      {
+        "name": "Efrat Rayten",
+        "partyId": "dem",
+        "role": "Communications"
+      },
+      {
+        "name": "Gilad Kariv",
+        "partyId": "dem",
+        "role": "Culture and Sports"
+      },
+      {
+        "name": "Elazar Stern",
+        "partyId": "yashar",
+        "role": "Agriculture and Food Security"
+      },
+      {
+        "name": "Merav Ben-Ari",
+        "partyId": "together",
+        "role": "Tourism; Knesset liaison",
+        "faction": "Yesh Atid"
+      },
+      {
+        "name": "Shira Shapira",
+        "partyId": "yashar",
+        "role": "Heritage"
+      },
+      {
+        "name": "Oshrat Gani Gonen",
+        "partyId": "yashar",
+        "role": "Settlements"
+      }
+    ],
+    "deputies": [
+      {
+        "name": "Bruria Naim Arman",
+        "partyId": "yashar",
+        "role": "Deputy Finance Minister"
+      },
+      {
+        "name": "Yaakov Asher",
+        "partyId": "utj",
+        "role": "Deputy Interior Minister"
+      }
+    ],
+    "note": "Eisenkot holds Interior and Religious Services, reportedly so they can go to Shas if it joins.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+      },
+      {
+        "name": "Channel 13 (Hebrew)",
+        "url": "https://13tv.co.il/item/news/politics/politics/netanyahu-4-905512377/"
+      }
+    ]
+  }
 }
