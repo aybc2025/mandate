@@ -36,6 +36,8 @@ Prefer Times of Israel, Jerusalem Post, Haaretz, Ynet, Israel Hayom, Kan, Reuter
   - 61 MKs nominate someone → `"knesset-nominee"`
   - government sworn in → `"government-formed"`; elections triggered → `"elections-called"`
 - `confidenceVote` (optional): starting positions for the vote simulator. While a vote is pending, move each group's `expected` (`for`/`abstain`/`against`) and `detail` to match the latest sources, and refresh `sources` and `note`. Group seats must total 120; set `split: true` only on large blocs. Delete the whole field once the vote has been held.
+- `voteResult` (optional): how the confidence vote went — per party `for`/`against`/`abstain`/`absent` (must total its seats), plus `named` MKs who broke from their side. Historical record: change only to correct an error.
+- `cabinet` (optional): ministers, deputies and Prime Minister's Office holders. Update on appointments, resignations or a party joining or leaving (and then `signed` too); set `asOf` to the date of the change.
 - `scenarios`: adjust notes when paths change; add/remove only when clearly warranted (ids lowercase-hyphen).
 
 ## 4. Rules

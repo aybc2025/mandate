@@ -100,6 +100,36 @@ if (d.confidenceVote !== undefined) {
   for (const src of v.sources || []) if (!str(src.name, 60) || !httpsUrl(src.url)) err('confidenceVote: source needs a name and an https URL')
 }
 
+// voteResult (optional): how the confidence vote actually went, party by party.
+if (d.voteResult !== undefined) {
+  const v = d.voteResult || {}
+  const KEYS = ['for', 'against', 'abstain', 'absent']
+  if (!isDate(v.date) || !str(v.note, 300)) err('voteResult: date/note')
+  for (const p of d.parties || []) {
+    const row = v.parties?.[p.id]
+    if (!row || !KEYS.every((k) => Number.isInteger(row[k]) && row[k] >= 0)) err(`voteResult ${p.id}: needs ${KEYS.join('/')} counts`)
+    else if (KEYS.reduce((s, k) => s + row[k], 0) !== p.seats) err(`voteResult ${p.id}: counts must total ${p.seats}`)
+  }
+  for (const n of v.named || []) {
+    if (!str(n.name, 60) || !ids.has(n.partyId) || !KEYS.includes(n.vote)) err(`voteResult named ${n.name}: name/partyId/vote`)
+    if (n.note !== undefined && !str(n.note, 140)) err(`voteResult named ${n.name}: note too long`)
+  }
+  if (!Array.isArray(v.sources) || !v.sources.length) err('voteResult: needs at least one source')
+  for (const src of v.sources || []) if (!str(src.name, 60) || !httpsUrl(src.url)) err('voteResult: source needs a name and an https URL')
+}
+
+// cabinet (optional): the sworn-in government.
+if (d.cabinet !== undefined) {
+  const c = d.cabinet || {}
+  if (!isDate(c.asOf) || !str(c.note, 300)) err('cabinet: asOf/note')
+  for (const o of c.office || []) if (!str(o.name, 60) || !str(o.role, 100)) err('cabinet.office: name/role')
+  if (!Array.isArray(c.ministers) || !c.ministers.length) err('cabinet.ministers missing')
+  for (const p of [...(c.ministers || []), ...(c.deputies || [])])
+    if (!str(p.name, 60) || !str(p.role, 100) || !ids.has(p.partyId)) err(`cabinet ${p.name}: name/role/partyId`)
+  if (!Array.isArray(c.sources) || !c.sources.length) err('cabinet: needs at least one source')
+  for (const src of c.sources || []) if (!str(src.name, 60) || !httpsUrl(src.url)) err('cabinet: source needs a name and an https URL')
+}
+
 const tids = new Set()
 const today = new Date(Date.now() + 2 * 864e5).toISOString().slice(0, 10)
 for (const t of d.timeline || []) {
