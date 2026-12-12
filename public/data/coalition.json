@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "checkedAt": "2026-12-11T12:58:14Z",
+  "updated": "2026-12-12",
+  "checkedAt": "2026-12-12T13:02:31Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -28,13 +28,13 @@
     "utj"
   ],
   "status": {
-    "headline": "Eisenkot sworn in as prime minister after a 58–50 vote; Netanyahu moves to the opposition",
-    "summary": "The Knesset approved Gadi Eisenkot's government on Thursday, December 10, by 58 votes to 50, with the Joint List's 11 members abstaining and one Likud MK absent. Ra'am voted for it from outside the coalition of Yashar, Yesh Atid, The Democrats, Yisrael Beiteinu and UTJ; Bennett, two UTJ MKs, one Yashar MK and one Yisrael Beiteinu MK voted against. Ministers began taking over their offices on Friday, and a handover meeting between Netanyahu and Eisenkot had started in the early afternoon. Netanyahu has vowed to topple the government and called a protest in Tel Aviv for Saturday night.",
+    "headline": "Rival Tel Aviv rallies set for Saturday night as the new Eisenkot government begins work",
+    "summary": "Eisenkot's government, approved 58–50 on December 10 with Ra'am's support and the Joint List abstaining, has named its security cabinet and begun taking over ministries. N12 reports that Mansour Abbas told Ra'am members the party will back it from outside for now and may later discuss joining, while Liberman said he expects Shas to join within one to two months; no agreement with either is reported. Bennett, who voted against, called the minority government a historically wrong choice. Netanyahu, now in opposition, has urged supporters to protest on Kaplan Street on Saturday night, when a rally backing the government is also planned nearby.",
     "watch": [
-      "Will Shas join and take the Interior and Religious Services posts reportedly held open for it?",
+      "Will Shas join within the one to two months Liberman expects?",
       "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
-      "Will the government set up an October 7 state commission of inquiry in its first week, as Eisenkot said?",
-      "How will a government approved with fewer than 61 votes manage Knesset votes and the next budget?"
+      "Will an October 7 state commission be set up in the first week, as Eisenkot said, or by the reported 14-day deadline?",
+      "Can a government approved with fewer than 61 votes pass the Basic Law on service and the 2027–28 budget?"
     ]
   },
   "parties": [
@@ -68,7 +68,7 @@
         "bio": "Led Ra'am into the 2021 Bennett–Lapid government, the first time an Arab party joined an Israeli coalition."
       },
       "about": "Islamist-conservative party rooted in the southern branch of the Islamic Movement.",
-      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10, supporting it from outside. No coalition agreement or government post for it has been reported."
+      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10, supporting it from outside. N12 reported on Dec 12 that Mansour Abbas told members Ra'am is not joining for now, may discuss joining later if its demands are met, and will not use its votes to extort the government. No coalition agreement or government post for it has been reported."
     },
     {
       "id": "dem",
@@ -100,7 +100,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Yesh Atid is in the government, with Yair Lapid as Foreign Minister. Bennett voted against it on Dec 10, objecting to its haredi draft and funding terms and reliance on Arab parties, and said he will stay in the Knesset. Six of Bennett's MKs had earlier broken away to back Eisenkot."
+      "stance": "Yesh Atid is in the government, with Yair Lapid as Foreign Minister. Bennett voted against it on Dec 10, and on Dec 11 called a minority government dependent on haredi and Arab parties a historically wrong choice, while wishing it success. He has said he will stay in the Knesset. Six of his MKs had earlier broken away to back Eisenkot."
     },
     {
       "id": "yashar",
@@ -132,7 +132,7 @@
         "bio": "Founded Yisrael Beiteinu in 1999. Former defence minister and finance minister, and a long-time advocate of drafting haredi men."
       },
       "about": "Secular right-wing party with roots among immigrants from the former Soviet Union.",
-      "stance": "In the government under its signed coalition agreement: Avigdor Liberman is Defense Minister and acting prime minister, and Oded Forer is Justice Minister. MK Sharon Sharabi voted against the government on Dec 10."
+      "stance": "In the government under its signed coalition agreement: Avigdor Liberman is Defense Minister and acting prime minister, and Oded Forer is Justice Minister. Liberman has said he expects Shas to join within one to two months and that efforts to widen the coalition continue. MK Sharon Sharabi voted against the government on Dec 10."
     },
     {
       "id": "likud",
@@ -148,7 +148,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government and return to power, and called supporters to a Tel Aviv protest on Dec 12. MK Nir Barkat urged him to step down as party leader to allow a unity government and was absent from the vote."
+      "stance": "In opposition since the Dec 10 vote. On Dec 11 Netanyahu pledged a determined opposition and called supporters to a Tel Aviv protest on Saturday night, Dec 12. He has vowed to topple the government. MK Nir Barkat urged him to step down as party leader to allow a unity government and was absent from the vote."
     },
     {
       "id": "shas",
@@ -164,7 +164,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Not in the government sworn in on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios so they can go to Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government."
+      "stance": "Voted against the government on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios for Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government. Liberman has since said he expects it to join within one to two months."
     },
     {
       "id": "utj",
@@ -237,7 +237,7 @@
         "joint",
         "raam"
       ],
-      "note": "The 67 who recommended Eisenkot. On Dec 10 Ra'am voted for the government and the Joint List abstained, both from outside it. Bennett voted against."
+      "note": "The 67 who recommended Eisenkot. On Dec 10 Ra'am voted for the government and the Joint List abstained, both from outside it. Bennett voted against. Abbas reportedly says Ra'am stays outside for now."
     },
     {
       "id": "change-bloc-haredi-parties",
@@ -250,7 +250,7 @@
         "utj",
         "shas"
       ],
-      "note": "Exactly 61 on paper. UTJ is in the government; Interior and Religious Services are reportedly held open for Shas, whose leader said on Dec 8 it will not join."
+      "note": "Exactly 61 on paper. UTJ is in the government; Interior and Religious Services are reportedly held open for Shas. Deri reportedly ruled out joining on Dec 8; Liberman has since said he expects Shas to join within one to two months."
     },
     {
       "id": "change-bloc-utj",
@@ -2029,6 +2029,144 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-in-first-interview-as-opposition-leader-says-hed-support-eisenkot-striking-iran"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-first-cabinet-meeting-security-cabinet",
+      "date": "2026-12-11",
+      "title": "New government approves an eight-member security cabinet as its first act",
+      "text": "The members are Eisenkot, Yoram Cohen, Avigdor Liberman, Yair Lapid, Yair Golan, Finance Minister Liran Avisar Ben Horin, Justice Minister Oded Forer and Transportation Minister Keren Terner. At the first cabinet meeting, Eisenkot said the government was taking office at a very charged time and would work for all citizens.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "yb",
+        "together",
+        "dem"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+        },
+        {
+          "name": "Jewish Chronicle",
+          "url": "https://www.thejc.com/news/israel/eisenkot-approves-security-cabinet-and-vows-to-govern-for-all-israelis-e8ebmyo2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-coalition-agreement-deadlines",
+      "date": "2026-12-11",
+      "title": "Coalition agreements set early deadlines on the inquiry, the draft law and the budget",
+      "text": "Maariv reports deadlines counted from the government's formation: 10 days to complete the UTJ deal, 14 days to set up an October 7 state commission of inquiry, 90 days to pass the Basic Law on service and 145 days to pass the 2027 and 2028 budgets. The 2027 budget cannot get its final vote before the Basic Law passes. Under the UTJ deal, another faction or breakaway MK may join only if all founding factions consent.",
+      "tags": [
+        "deal",
+        "knesset",
+        "haredim"
+      ],
+      "parties": [
+        "yashar",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Maariv (Hebrew)",
+          "url": "https://www.maariv.co.il/news/politics/article-1397531"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-liberman-expects-shas-to-join",
+      "date": "2026-12-11",
+      "title": "Liberman says he expects Shas to join the government within one to two months",
+      "text": "In a Maariv interview, the defense minister said he has reasonable grounds to expect Shas to join, though he has not spoken with Aryeh Deri in several years. He said efforts to widen the coalition are not over, including contacts with Likud figures. No agreement with Shas or any Likud MK is reported.",
+      "tags": [
+        "unity",
+        "haredim"
+      ],
+      "parties": [
+        "yb",
+        "shas",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Walla (Hebrew)",
+          "url": "https://www.walla.co.il/news/politics/383965561"
+        },
+        {
+          "name": "Maariv (Hebrew)",
+          "url": "https://www.maariv.co.il/news/politics/article-1397775"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-bennett-criticises-minority-government",
+      "date": "2026-12-11",
+      "title": "Bennett calls the minority government a historically wrong choice",
+      "text": "In a post on Friday, Bennett said the change bloc's leaders preferred a minority government dependent on haredi and Arab parties to a Zionist unity government built on those who serve. He called the choice politically convenient but historically wrong, and wished Eisenkot and the government success.",
+      "tags": [
+        "strategy",
+        "haredim"
+      ],
+      "parties": [
+        "together",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Walla (Hebrew)",
+          "url": "https://www.walla.co.il/news/politics/383965602"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-raam-outside-support-for-now",
+      "date": "2026-12-12",
+      "title": "Abbas tells Ra'am members the party stays outside the government for now",
+      "text": "N12 reports that Mansour Abbas said Ra'am will support the government without joining it for now and will seek a dialogue on possibly joining later in return for meeting its demands. He said it will not use its votes to extort or embarrass the government, but will reconsider if it finds no real partner. No written agreement is reported.",
+      "tags": [
+        "strategy",
+        "knesset"
+      ],
+      "parties": [
+        "raam",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "N12 (Hebrew)",
+          "url": "https://www.mako.co.il/news-politics/2026_q4/Article-a9e3efca57762a1032.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-rival-tel-aviv-rallies-planned",
+      "date": "2026-12-12",
+      "title": "Rallies for and against the new government planned in Tel Aviv on Saturday night",
+      "text": "A rally backing the government, calling for an October 7 state commission of inquiry, is set for 7.30pm at Hostages Square. The protest Netanyahu urged supporters to join is set for 8.30pm on Kaplan Street. Police announced road closures. A woman accused of threatening government leaders online was arrested and released to house arrest, Times of Israel reported.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Davar (Hebrew)",
+          "url": "https://www.davar1.co.il/712157/"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/police-arrest-jewish-woman-who-threatened-to-assassinate-leaders-of-eisenkot-government/"
         }
       ]
     }
