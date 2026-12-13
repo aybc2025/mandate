@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "checkedAt": "2026-12-12T13:02:31Z",
+  "updated": "2026-12-13",
+  "checkedAt": "2026-12-13T13:01:43Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -28,12 +28,12 @@
     "utj"
   ],
   "status": {
-    "headline": "Rival Tel Aviv rallies set for Saturday night as the new Eisenkot government begins work",
-    "summary": "Eisenkot's government, approved 58–50 on December 10 with Ra'am's support and the Joint List abstaining, has named its security cabinet and begun taking over ministries. N12 reports that Mansour Abbas told Ra'am members the party will back it from outside for now and may later discuss joining, while Liberman said he expects Shas to join within one to two months; no agreement with either is reported. Bennett, who voted against, called the minority government a historically wrong choice. Netanyahu, now in opposition, has urged supporters to protest on Kaplan Street on Saturday night, when a rally backing the government is also planned nearby.",
+    "headline": "Cabinet to vote Monday on an October 7 state inquiry; protest against the government ends in 30 arrests",
+    "summary": "Eisenkot says his cabinet will vote on Monday, December 14, to set up a state commission of inquiry into October 7. On Saturday night rival rallies were held in Tel Aviv, part of the protest against the government blocked the Ayalon Highway for about five hours, and Netanyahu, now in opposition, said the struggle had only begun. Mansour Abbas, whose Ra'am party backs the government from outside, said he cannot promise it will last. Liberman has said he expects Shas to join within one to two months; no agreement with Shas is reported.",
     "watch": [
+      "Will the cabinet approve the October 7 state commission on Monday, and whom will Supreme Court President Amit appoint to it?",
       "Will Shas join within the one to two months Liberman expects?",
       "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
-      "Will an October 7 state commission be set up in the first week, as Eisenkot said, or by the reported 14-day deadline?",
       "Can a government approved with fewer than 61 votes pass the Basic Law on service and the 2027–28 budget?"
     ]
   },
@@ -68,7 +68,7 @@
         "bio": "Led Ra'am into the 2021 Bennett–Lapid government, the first time an Arab party joined an Israeli coalition."
       },
       "about": "Islamist-conservative party rooted in the southern branch of the Islamic Movement.",
-      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10, supporting it from outside. N12 reported on Dec 12 that Mansour Abbas told members Ra'am is not joining for now, may discuss joining later if its demands are met, and will not use its votes to extort the government. No coalition agreement or government post for it has been reported."
+      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10 and support it from outside, without a coalition agreement. On Dec 13 Mansour Abbas said he cannot promise the government will last and that Ra'am will pursue its goals gradually, aiming to gain a foothold in the coalition. N12 had reported on Dec 12 that he told members Ra'am may discuss joining later."
     },
     {
       "id": "dem",
@@ -148,7 +148,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "In opposition since the Dec 10 vote. On Dec 11 Netanyahu pledged a determined opposition and called supporters to a Tel Aviv protest on Saturday night, Dec 12. He has vowed to topple the government. MK Nir Barkat urged him to step down as party leader to allow a unity government and was absent from the vote."
+      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government and, after the Dec 12 Tel Aviv protest he had called for, said the struggle had only begun. Likud accused police of selective enforcement in dispersing it. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government."
     },
     {
       "id": "shas",
@@ -212,7 +212,7 @@
         "bio": "National security minister in the 2022–26 government. A lawyer and long-time far-right activist."
       },
       "about": "Far-right party.",
-      "stance": "Recommended Netanyahu and is in opposition. Opposed to any government that relies on Arab parties. Ben-Gvir held his own farewell without his successor, Yair Golan."
+      "stance": "Recommended Netanyahu and is in opposition. Opposed to any government that relies on Arab parties. Itamar Ben-Gvir joined the Dec 12 highway blockade in Tel Aviv, where he was hit by a police water cannon."
     }
   ],
   "scenarios": [
@@ -237,7 +237,7 @@
         "joint",
         "raam"
       ],
-      "note": "The 67 who recommended Eisenkot. On Dec 10 Ra'am voted for the government and the Joint List abstained, both from outside it. Bennett voted against. Abbas reportedly says Ra'am stays outside for now."
+      "note": "The 67 who recommended Eisenkot. On Dec 10 Ra'am voted for the government and the Joint List abstained, both from outside it. Bennett voted against. On Dec 13 Abbas said he cannot promise the government will last."
     },
     {
       "id": "change-bloc-haredi-parties",
@@ -2167,6 +2167,112 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/police-arrest-jewish-woman-who-threatened-to-assassinate-leaders-of-eisenkot-government/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tel-aviv-rallies-highway-blockade",
+      "date": "2026-12-12",
+      "title": "Rival Tel Aviv rallies held; protest against the government ends in a highway blockade and arrests",
+      "text": "Part of the opposition protest blocked the Ayalon Highway for about five hours; police said 30 people were arrested and five officers hurt. Netanyahu, who addressed supporters by video, said the struggle had only begun. A separate rally backing the government drew several thousand to Hostages Square, and coalition MK Yaakov Asher of UTJ criticised how police dispersed the protest.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "likud",
+        "yashar",
+        "otzma",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+        },
+        {
+          "name": "Channel 14 (Hebrew)",
+          "url": "https://www.c14.co.il/article/1839572"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-state-inquiry-cabinet-vote-monday",
+      "date": "2026-12-13",
+      "title": "Eisenkot says the cabinet will vote Monday on an October 7 state commission of inquiry",
+      "text": "Eisenkot told Supreme Court President Isaac Amit on Sunday that the government will bring the commission to a vote on December 14. Under the law, Amit appoints its members. The coalition agreements give the government 14 days from the swearing-in to set it up.",
+      "tags": [
+        "deal",
+        "strategy"
+      ],
+      "parties": [
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-cabinet-to-approve-october-7-state-commission-of-inquiry-tomorrow"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/b1l4nj2xxe"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-ministers-resign-knesset-seats",
+      "date": "2026-12-13",
+      "title": "Lapid, Tibon and Altshuler give up Knesset seats under the Norwegian Law",
+      "text": "The three ministers keep their cabinet posts; Amir Strugo, Naor Shiri and Ron Barkai are due to enter the Knesset. Ynet reports Strugo is expected to join the six MKs who left Bennett's party. Times of Israel says eight ministers have now vacated seats since the swearing-in, a move that does not change any party's seat total.",
+      "tags": [
+        "knesset"
+      ],
+      "parties": [
+        "together",
+        "yashar",
+        "yb",
+        "dem",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/3-more-ministers-relinquish-knesset-seats-to-make-way-for-party-colleagues/"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/rih3vj5ez"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-abbas-no-guarantee-government-lasts",
+      "date": "2026-12-13",
+      "title": "Abbas says he cannot promise the government will last",
+      "text": "In a Radio Nas interview, the Ra'am leader pointed to parliamentary difficulties from the government's first day. He said Ra'am will pursue its goals calmly and gradually, aiming for a foothold in this coalition and a future government. Ra'am backs the government from outside, without a coalition agreement. Right-wing activists and reservists protested outside his home in Maghar.",
+      "tags": [
+        "strategy",
+        "knesset"
+      ],
+      "parties": [
+        "raam",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Kikar HaShabbat (Hebrew)",
+          "url": "https://www.kikar.co.il/political-news/mansour-abbas-eisenkot-coalition-doubt"
+        },
+        {
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-israel/mansour-abbas-eisenkot-government-survival"
         }
       ]
     }
