@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "checkedAt": "2026-12-13T13:01:43Z",
+  "updated": "2026-12-14",
+  "checkedAt": "2026-12-14T12:57:29Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -28,13 +28,14 @@
     "utj"
   ],
   "status": {
-    "headline": "Cabinet to vote Monday on an October 7 state inquiry; protest against the government ends in 30 arrests",
-    "summary": "Eisenkot says his cabinet will vote on Monday, December 14, to set up a state commission of inquiry into October 7. On Saturday night rival rallies were held in Tel Aviv, part of the protest against the government blocked the Ayalon Highway for about five hours, and Netanyahu, now in opposition, said the struggle had only begun. Mansour Abbas, whose Ra'am party backs the government from outside, said he cannot promise it will last. Liberman has said he expects Shas to join within one to two months; no agreement with Shas is reported.",
+    "headline": "Cabinet unanimously approves an October 7 state inquiry; Likud calls it biased",
+    "summary": "On December 14 the cabinet approved a state commission of inquiry into October 7, whose members Supreme Court President Isaac Amit is to appoint, and seven deputy ministers. A day earlier, the first arrest of a haredi draft evader since the swearing-in drew a protest from UTJ minister Yitzhak Goldknopf. Netanyahu, in opposition, said on Sunday he would fight the government vigorously but without violence. The government relies on Ra'am's outside support, and no agreement with Shas is reported.",
     "watch": [
-      "Will the cabinet approve the October 7 state commission on Monday, and whom will Supreme Court President Amit appoint to it?",
-      "Will Shas join within the one to two months Liberman expects?",
+      "Whom will Supreme Court President Amit appoint to the October 7 state commission?",
+      "Will the Knesset pass the repeal of the attorney-general and broadcasting laws in their final readings?",
       "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
-      "Can a government approved with fewer than 61 votes pass the Basic Law on service and the 2027–28 budget?"
+      "How will draft-evader arrests affect UTJ while the Basic Law on service is pending?",
+      "Will Shas join within the one to two months Liberman expects?"
     ]
   },
   "parties": [
@@ -84,7 +85,7 @@
         "bio": "Former IDF deputy chief of staff. Took over Labor in 2024 and led its merger with Meretz into The Democrats."
       },
       "about": "Left-wing party formed by the merger of Labor and Meretz.",
-      "stance": "In the government sworn in on Dec 10 under its signed coalition agreement. Yair Golan is National Security Minister and a deputy prime minister, and the party also holds the Labor and Welfare, Culture and Sports, and Communications ministries."
+      "stance": "In the government sworn in on Dec 10 under its signed coalition agreement. Yair Golan is Public Security Minister and a deputy prime minister, and the party also holds the Labor and Welfare, Culture and Sports, and Communications ministries. Nimrod Sheffer was approved as deputy public security minister on Dec 14."
     },
     {
       "id": "together",
@@ -116,7 +117,7 @@
         "bio": "IDF chief of staff 2015–19. Joined Benny Gantz's National Unity in 2022 and sat in the wartime cabinet, then left to found Yashar."
       },
       "about": "New centrist party, now the second-largest in the Knesset.",
-      "stance": "Eisenkot was sworn in as prime minister on Dec 10 after a 58–50 confidence vote and also holds the Interior portfolio. MK Elyasaf Peretz voted against. Eisenkot said a state commission of inquiry into October 7 will be set up within the first week."
+      "stance": "Eisenkot was sworn in as prime minister on Dec 10 after a 58–50 confidence vote and also holds the Interior portfolio. MK Elyasaf Peretz voted against. On Dec 14 his cabinet unanimously approved a state commission of inquiry into October 7."
     },
     {
       "id": "yb",
@@ -132,7 +133,7 @@
         "bio": "Founded Yisrael Beiteinu in 1999. Former defence minister and finance minister, and a long-time advocate of drafting haredi men."
       },
       "about": "Secular right-wing party with roots among immigrants from the former Soviet Union.",
-      "stance": "In the government under its signed coalition agreement: Avigdor Liberman is Defense Minister and acting prime minister, and Oded Forer is Justice Minister. Liberman has said he expects Shas to join within one to two months and that efforts to widen the coalition continue. MK Sharon Sharabi voted against the government on Dec 10."
+      "stance": "In the government under its signed coalition agreement: Avigdor Liberman is Defense Minister and acting prime minister, and Oded Forer is Justice Minister; Hamad Amar was approved as deputy defense minister on Dec 14. Liberman has said he expects Shas to join within one to two months and that efforts to widen the coalition continue. MK Sharon Sharabi voted against the government on Dec 10."
     },
     {
       "id": "likud",
@@ -148,7 +149,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government and, after the Dec 12 Tel Aviv protest he had called for, said the struggle had only begun. Likud accused police of selective enforcement in dispersing it. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government."
+      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government, and on Dec 13 said the fight would be without violence. On Dec 14 Likud called the new October 7 state commission biased and political. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government."
     },
     {
       "id": "shas",
@@ -180,7 +181,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Joined the government under the agreement signed on Dec 9, which provides for a Basic Law on service within 90 days. Five of its seven MKs voted for the government on Dec 10; Meir Porush and Eliakim Stark voted against. Times of Israel lists Housing for the party and a deputy interior minister post for Yaakov Asher."
+      "stance": "Joined the government under the Dec 9 agreement, which provides for a Basic Law on service within 90 days; two of its seven MKs voted against on Dec 10. Yaakov Asher and Moshe Rosenthal were approved as deputy ministers (Interior, Education) on Dec 14. Minister Yitzhak Goldknopf called the Dec 13 arrest of a haredi draft evader a disgrace. Times of Israel lists Housing for the party."
     },
     {
       "id": "rz",
@@ -196,7 +197,7 @@
         "bio": "Finance minister in the 2022–26 government, also responsible for civil affairs in the West Bank."
       },
       "about": "Pro-settlement religious-nationalist list, running with Zehut.",
-      "stance": "Recommended Netanyahu and is in opposition. Israel Hayom reports Smotrich is holding no handover ceremony, offered an orderly transfer, and called the government illegitimate because it relies on Arab parties."
+      "stance": "Recommended Netanyahu and is in opposition. Israel Hayom reports Smotrich is holding no handover ceremony, offered an orderly transfer, and called the government illegitimate because it relies on Arab parties. On Dec 14 he said the October 7 commission's results are written in advance and that it would be cancelled by legislation."
     },
     {
       "id": "otzma",
@@ -212,7 +213,7 @@
         "bio": "National security minister in the 2022–26 government. A lawyer and long-time far-right activist."
       },
       "about": "Far-right party.",
-      "stance": "Recommended Netanyahu and is in opposition. Opposed to any government that relies on Arab parties. Itamar Ben-Gvir joined the Dec 12 highway blockade in Tel Aviv, where he was hit by a police water cannon."
+      "stance": "Recommended Netanyahu and is in opposition. Opposed to any government that relies on Arab parties. Itamar Ben-Gvir joined the Dec 12 highway blockade in Tel Aviv, where he was hit by a police water cannon. On Dec 14 he opposed the new October 7 state commission."
     }
   ],
   "scenarios": [
@@ -2275,6 +2276,133 @@
           "url": "https://www.jfeed.com/news-israel/mansour-abbas-eisenkot-government-survival"
         }
       ]
+    },
+    {
+      "id": "2026-12-13-first-haredi-draft-arrest",
+      "date": "2026-12-13",
+      "title": "First haredi draft evader arrested under the new government; Goldknopf objects",
+      "text": "A yeshiva student was arrested and handed to military police on Sunday evening, and haredi protesters briefly blocked roads. Housing Minister Yitzhak Goldknopf of UTJ called it a disgrace, said his party joined the government to end the pursuit of Torah students, and pledged to pass legislation quickly. No move to leave the government was reported.",
+      "tags": [
+        "haredim"
+      ],
+      "parties": [
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Ynet (Hebrew)",
+          "url": "https://www.ynet.co.il/news/article/bjz02rhg7g"
+        },
+        {
+          "name": "Channel 13 (Hebrew)",
+          "url": "https://13tv.co.il/item/news/politics/politics/xwqpj-905515713/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-second-night-protest-netanyahu-without-violence",
+      "date": "2026-12-13",
+      "title": "Police arrest 16 at a second night of protest; Netanyahu says the fight will be without violence",
+      "text": "Right-wing protesters tried again on Sunday to block Tel Aviv's Ayalon Highway in a demonstration police said was not authorised. Netanyahu said in a video address that his camp would fight the government vigorously but without violence and would work to replace it.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/h1u29yhgxl"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-vows-to-fight-government-without-violence-toning-down-rhetoric-as-protests-go-on/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-cabinet-approves-state-commission",
+      "date": "2026-12-14",
+      "title": "Cabinet unanimously approves a state commission of inquiry into October 7",
+      "text": "Supreme Court President Isaac Amit is to appoint the five-member panel, which may make personal recommendations and is to report interim conclusions within a year and final ones within two. Likud called it a biased political commission with conclusions known in advance, and Smotrich said it would be cancelled by legislation. President Herzog welcomed it.",
+      "tags": [
+        "deal",
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud",
+        "rz",
+        "otzma"
+      ],
+      "sources": [
+        {
+          "name": "Ynet (Hebrew)",
+          "url": "https://www.ynet.co.il/news/article/hy4rkzteqg"
+        },
+        {
+          "name": "AP via WSLS",
+          "url": "https://www.wsls.com/news/world/2026/12/14/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+        },
+        {
+          "name": "Israel Hayom (Hebrew)",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22059895"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-seven-deputy-ministers",
+      "date": "2026-12-14",
+      "title": "Cabinet approves seven deputy ministers after three MKs turn down posts",
+      "text": "They include UTJ's Yaakov Asher at Interior and Moshe Rosenthal at Education, and Yisrael Beiteinu's Hamad Amar at Defense. Yulia Malinovsky, Inbar Harosh Gitti and Inbar Yehezkeli gave up planned posts, amid public criticism over the number of appointments. i24NEWS reports the cabinet also renamed the National Security Ministry, now under Yair Golan, as the Public Security Ministry.",
+      "tags": [
+        "strategy",
+        "knesset"
+      ],
+      "parties": [
+        "yashar",
+        "utj",
+        "yb",
+        "dem"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-holds-first-meeting-with-ag-who-had-bitter-ties-with-last-government/"
+        },
+        {
+          "name": "Kipa (Hebrew)",
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1238777-0/"
+        },
+        {
+          "name": "i24NEWS (Hebrew)",
+          "url": "https://www.i24news.tv/he/news/news/politics/government-approves-seven-deputy-ministers"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-knesset-repeal-votes-due",
+      "date": "2026-12-14",
+      "title": "Knesset due to hold final votes on repealing the attorney-general and broadcasting laws",
+      "text": "Second and third readings are expected later on Monday on bills to cancel two laws passed under the previous government: one weakening the attorney general's role and one reforming broadcasting. No result had been reported at the time of this update.",
+      "tags": [
+        "knesset"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Walla (Hebrew)",
+          "url": "https://www.walla.co.il/news/politics/383965915"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-repeal-of-law-weakening-attorney-general-to-final-votes/"
+        }
+      ]
     }
   ],
   "voteResult": {
@@ -2400,7 +2528,7 @@
     ]
   },
   "cabinet": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-14",
     "office": [
       {
         "name": "Gadi Eisenkot",
@@ -2433,7 +2561,7 @@
       {
         "name": "Yair Golan",
         "partyId": "dem",
-        "role": "National (internal) Security; deputy PM"
+        "role": "Public Security; deputy PM"
       },
       {
         "name": "Yoram Cohen",
@@ -2549,10 +2677,39 @@
         "name": "Yaakov Asher",
         "partyId": "utj",
         "role": "Deputy Interior Minister"
+      },
+      {
+        "name": "Hamad Amar",
+        "partyId": "yb",
+        "role": "Deputy Defense Minister"
+      },
+      {
+        "name": "Devora Bachar",
+        "partyId": "yashar",
+        "role": "Deputy Foreign Minister"
+      },
+      {
+        "name": "Moshe Rosenthal",
+        "partyId": "utj",
+        "role": "Deputy Education Minister"
+      },
+      {
+        "name": "Nimrod Sheffer",
+        "partyId": "dem",
+        "role": "Deputy Public Security Minister"
+      },
+      {
+        "name": "Kamil Abu Rukun",
+        "partyId": "yashar",
+        "role": "Deputy Minister in the Prime Minister's Office"
       }
     ],
     "note": "Eisenkot holds Interior and Religious Services, reportedly so they can go to Shas if it joins.",
     "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/eisenkot-holds-first-meeting-with-ag-who-had-bitter-ties-with-last-government/"
+      },
       {
         "name": "Times of Israel",
         "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
