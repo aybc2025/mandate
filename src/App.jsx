@@ -7,6 +7,7 @@ import PathsPage from './pages/PathsPage'
 import TimelinePage from './pages/TimelinePage'
 import VotePage from './pages/VotePage'
 import SystemPage from './pages/SystemPage'
+import GovernmentPage from './pages/GovernmentPage'
 import PartiesPage from './pages/PartiesPage'
 
 export default function App() {
@@ -22,6 +23,7 @@ export default function App() {
             <Route path="vote" element={<VotePage />} />
             <Route path="timeline" element={<TimelinePage />} />
             <Route path="system" element={<SystemPage />} />
+            <Route path="government" element={<GovernmentPage />} />
             <Route path="parties" element={<PartiesPage />} />
             <Route path="parties/:partyId" element={<PartiesPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />

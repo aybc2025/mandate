@@ -6,7 +6,7 @@ import NavIcon from './NavIcon'
 export default function TabBar() {
   return (
     <nav aria-label="Main" className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-line bg-panel md:hidden">
-      <ul className="grid grid-cols-6">
+      <ul className="grid grid-cols-7">
         {ROUTES.map((r) => (
           <li key={r.path}>
             <NavLink
