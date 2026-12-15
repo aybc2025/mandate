@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "checkedAt": "2026-12-14T12:57:29Z",
+  "updated": "2026-12-15",
+  "checkedAt": "2026-12-15T12:58:33Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -28,14 +28,14 @@
     "utj"
   ],
   "status": {
-    "headline": "Cabinet unanimously approves an October 7 state inquiry; Likud calls it biased",
-    "summary": "On December 14 the cabinet approved a state commission of inquiry into October 7, whose members Supreme Court President Isaac Amit is to appoint, and seven deputy ministers. A day earlier, the first arrest of a haredi draft evader since the swearing-in drew a protest from UTJ minister Yitzhak Goldknopf. Netanyahu, in opposition, said on Sunday he would fight the government vigorously but without violence. The government relies on Ra'am's outside support, and no agreement with Shas is reported.",
+    "headline": "Knesset repeals attorney-general law 59-40; security cabinet convenes and Eisenkot to meet Trump next week",
+    "summary": "Early on December 15 the Knesset finally repealed the July law weakening the attorney general, 59 to 40, with the broadcasting-law repeal scheduled for Wednesday. The eight-member security cabinet is due to hold its first meeting on Tuesday evening, and Eisenkot is expected to meet Trump in Florida next week. Ynet reports the government must pass a budget by May 4, 2027 or face automatic elections. The government relies on Ra'am's outside support, and no agreement with Shas is reported.",
     "watch": [
+      "Will the Knesset pass the repeal of the broadcasting law in its final readings on Wednesday?",
+      "What will come out of Eisenkot's meeting with Trump at Mar-a-Lago next week?",
       "Whom will Supreme Court President Amit appoint to the October 7 state commission?",
-      "Will the Knesset pass the repeal of the attorney-general and broadcasting laws in their final readings?",
       "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
-      "How will draft-evader arrests affect UTJ while the Basic Law on service is pending?",
-      "Will Shas join within the one to two months Liberman expects?"
+      "Will the government bring a two-year budget to a first reading by early March?"
     ]
   },
   "parties": [
@@ -2401,6 +2401,75 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-repeal-of-law-weakening-attorney-general-to-final-votes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-knesset-repeals-attorney-general-law",
+      "date": "2026-12-15",
+      "title": "Knesset repeals the law weakening the attorney general, 59 to 40; broadcasting repeal set for Wednesday",
+      "text": "In an early-Tuesday vote, the Knesset gave final approval to cancelling a law passed in July that would have let ministers set aside attorney-general opinions and was due to take effect on January 1, 2027. Yashar MK Meirav Cohen presented the bill and called the reversal a campaign promise, while Simcha Rothman, a sponsor of the original law, said it was rushed. Ynet and the Jerusalem Post report that the repeal of the broadcasting law is scheduled for its final readings on Wednesday.",
+      "tags": [
+        "knesset"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/rkfzjvaemg"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918271"
+        },
+        {
+          "name": "i24NEWS",
+          "url": "https://i24news.tv/en/news/israel/politics/artc-knesset-repeals-law-curbing-attorney-general-s-powers-before-it-takes-effect"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-security-cabinet-first-meeting-trump-trip",
+      "date": "2026-12-15",
+      "title": "First meeting of the eight-member security cabinet set for Tuesday; Eisenkot expected to meet Trump next week",
+      "text": "Ynet reports the new security cabinet has eight members, down from 11 under Netanyahu, and is to discuss Iran, Gaza, Lebanon and Syria at its first meeting on Tuesday evening. It says White House officials confirmed Eisenkot will meet Trump at Mar-a-Lago, Florida, next week, on his first trip abroad as prime minister. Arutz Sheva also reported the visit is being coordinated, without a fixed date.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/s1mr35txmx"
+        },
+        {
+          "name": "Arutz Sheva",
+          "url": "https://www.israelnationalnews.com/news/438554"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-first-budget-test-may-4",
+      "date": "2026-12-15",
+      "title": "Ynet: coalition aims to pass a two-year budget by May 4 to avoid automatic elections",
+      "text": "Ynet reports the government has until May 4, 2027 to pass a budget through all readings, or the Knesset dissolves automatically and elections follow. Finance Minister Liran Avisar Ben-Horin must bring it to a first reading by late February or early March, and the report says opposition lawmakers see the budget as their best route to forcing elections. It adds that a dissolution bill or an alternative government would each need 61 votes, which neither bloc has on its own.",
+      "tags": [
+        "knesset",
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/h1joxqrlxl"
         }
       ]
     }
