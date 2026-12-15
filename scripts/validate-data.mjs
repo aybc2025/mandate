@@ -71,6 +71,15 @@ if (d.formallySigned !== undefined) {
   for (const id of d.formallySigned || []) if (!d.signed.includes(id)) err(`formallySigned: "${id}" is not in signed`)
 }
 
+// notSigned (optional): { partyId: n } — MKs of a party in `signed` who did not sign. Seats drop out of signed totals.
+if (d.notSigned !== undefined) {
+  for (const [id, n] of Object.entries(d.notSigned || {})) {
+    const p = (d.parties || []).find((x) => x.id === id)
+    if (!p || !d.signed.includes(id)) err(`notSigned: "${id}" must be a party in signed`)
+    else if (!Number.isInteger(n) || n < 1 || n >= p.seats) err(`notSigned ${id}: count must be an integer from 1 to ${p.seats - 1}`)
+  }
+}
+
 const scen = new Set()
 for (const sc of d.scenarios || []) {
   if (!/^[a-z0-9-]+$/.test(sc.id || '') || scen.has(sc.id)) err(`scenario ${sc.id}: bad or duplicate id`)

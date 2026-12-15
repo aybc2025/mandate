@@ -1,12 +1,13 @@
 import PartyAvatar from './PartyAvatar'
-import { dealStatus } from '../../lib/deals'
+import { dealStatus, notSignedOf } from '../../lib/deals'
 
 // Short status tag derived from data: who holds the mandate / has signed / has agreed to sign.
 const tagFor = (party, data) => {
   if (data.mandate.partyId === party.id) return 'holds the mandate'
   const deal = dealStatus(party.id, data)
-  if (deal === 'signed') return 'signed'
-  if (deal === 'agreed') return 'agreed to sign'
+  const part = notSignedOf(party.id, data) ? ` (${party.seats - notSignedOf(party.id, data)} of ${party.seats} MKs)` : ''
+  if (deal === 'signed') return `signed${part}`
+  if (deal === 'agreed') return `agreed to sign${part}`
   return null
 }
 

@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react'
 import { tally } from '../lib/seatMath'
-import { dealTiers } from '../lib/deals'
-import { STORAGE_CUSTOM } from '../constants'
+import { dealTiers, notSignedTotal } from '../lib/deals'
+import { MAJORITY, STORAGE_CUSTOM } from '../constants'
 
 export const SIGNED_ID = 'signed'
 export const CUSTOM_ID = 'custom'
@@ -46,7 +46,20 @@ export function useSelectedPath(data) {
       tentative: dealTiers(data).agreed,
       note: `Parties that have signed, or agreed to sign, a coalition deal with ${data.mandate.holder}. Ringed seats have agreed to sign but not yet signed.`,
     }
-    return [signed, ...data.scenarios].map((p) => ({ ...p, ...tally(p.parties, data.partyById) }))
+    const paths = [signed, ...data.scenarios].map((p) => ({ ...p, ...tally(p.parties, data.partyById) }))
+    // MKs of a signed party who did not sign don't count toward the signed total.
+    const missing = notSignedTotal(data)
+    if (missing > 0) {
+      const total = paths[0].total - missing
+      Object.assign(paths[0], {
+        total,
+        reaches: total >= MAJORITY,
+        short: Math.max(0, MAJORITY - total),
+        notSigned: data.notSigned,
+        note: `${signed.note} ${missing} MK${missing === 1 ? '' : 's'} of those parties did not sign and are not counted.`,
+      })
+    }
+    return paths
   }, [data])
 
   const custom = useMemo(
