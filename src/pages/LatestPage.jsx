@@ -8,7 +8,6 @@ import WatchList from '../components/latest/WatchList'
 import Hemicycle from '../components/hemicycle/Hemicycle'
 import TimelineEntry from '../components/timeline/TimelineEntry'
 import CoalitionChart from '../components/government/CoalitionChart'
-import VoteBreakdown from '../components/government/VoteBreakdown'
 import Cabinet from '../components/government/Cabinet'
 
 export default function LatestPage() {
@@ -39,7 +38,6 @@ export default function LatestPage() {
         </p>
       </StatusBand>
       <VoteLink data={data} />
-      {data.voteResult && <VoteBreakdown data={data} />}
       {data.cabinet && <Cabinet cabinet={data.cabinet} partyById={data.partyById} />}
       <WatchList items={data.status.watch} />
       <section aria-labelledby="recent" className="mx-auto max-w-6xl px-4 py-8 md:px-8">

@@ -1,10 +1,11 @@
-import { Navigate, useOutletContext } from 'react-router-dom'
+import { useOutletContext } from 'react-router-dom'
 import { useVoteSimulator } from '../hooks/useVoteSimulator'
 import { isPending } from '../lib/vote'
 import { longDate } from '../lib/format'
 import SourceLinks from '../components/common/SourceLinks'
 import VoteRow from '../components/vote/VoteRow'
 import VoteSummary from '../components/vote/VoteSummary'
+import VoteBreakdown from '../components/government/VoteBreakdown'
 
 function Simulator({ vote }) {
   const { votes, result, changed, choose, move, reset } = useVoteSimulator(vote.groups)
@@ -31,5 +32,12 @@ function Simulator({ vote }) {
 
 export default function VotePage() {
   const data = useOutletContext()
-  return isPending(data) ? <Simulator vote={data.confidenceVote} /> : <Navigate to="/" replace />
+  if (isPending(data)) return <Simulator vote={data.confidenceVote} />
+  if (data.voteResult) return <VoteBreakdown data={data} />
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-6 md:px-8 md:py-10">
+      <h1 className="font-display text-title font-bold">Confidence vote</h1>
+      <p className="mt-1 text-muted">No confidence vote has been scheduled yet.</p>
+    </div>
+  )
 }

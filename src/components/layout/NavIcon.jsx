@@ -13,6 +13,7 @@ const PATHS = {
       <path d="M12 8v4l3 2" />
     </>
   ),
+  vote: <path d="M5 12l4 4 10-10M4 20h16" />,
   system: <path d="M4 6h16M4 12h10M4 18h7" />,
   parties: (
     <>
