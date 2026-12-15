@@ -15,3 +15,7 @@ export const dealStatus = (partyId, data) => {
   if (signed.includes(partyId)) return 'signed'
   return null
 }
+
+// MKs of a signed party who did not personally sign (`data.notSigned`: { partyId: count }).
+export const notSignedOf = (partyId, data) => (data.signed.includes(partyId) ? (data.notSigned?.[partyId] ?? 0) : 0)
+export const notSignedTotal = (data) => data.signed.reduce((sum, id) => sum + notSignedOf(id, data), 0)

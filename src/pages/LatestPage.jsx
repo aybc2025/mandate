@@ -1,7 +1,7 @@
 import { Link, useOutletContext } from 'react-router-dom'
 import { useCountdown } from '../hooks/useCountdown'
 import { tally } from '../lib/seatMath'
-import { dealTiers } from '../lib/deals'
+import { dealTiers, notSignedTotal } from '../lib/deals'
 import StatusBand from '../components/latest/StatusBand'
 import VoteLink from '../components/vote/VoteLink'
 import WatchList from '../components/latest/WatchList'
@@ -13,6 +13,7 @@ export default function LatestPage() {
   const data = useOutletContext()
   const countdown = useCountdown(data.mandate, data.phase)
   const signed = tally(data.signed, data.partyById)
+  signed.total -= notSignedTotal(data)
   const { agreed } = dealTiers(data)
 
   return (
@@ -25,6 +26,7 @@ export default function LatestPage() {
             partyById={data.partyById}
             highlight={data.signed}
             tentative={agreed}
+            notSigned={data.notSigned}
             total={signed.total}
             caption={`Deals with ${data.mandate.holder.split(' ').at(-1)} so far`}
             legend="all"
