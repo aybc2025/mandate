@@ -15,6 +15,7 @@ const PATHS = {
   ),
   vote: <path d="M5 12l4 4 10-10M4 20h16" />,
   system: <path d="M4 6h16M4 12h10M4 18h7" />,
+  government: <path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6" />,
   parties: (
     <>
       <circle cx="9" cy="9" r="3" />

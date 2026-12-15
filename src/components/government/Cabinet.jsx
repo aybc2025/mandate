@@ -33,7 +33,7 @@ function Group({ title, people, partyById }) {
 export default function Cabinet({ cabinet, partyById }) {
   return (
     <section aria-labelledby="cabinet" className="mx-auto max-w-6xl px-4 py-8 md:px-8">
-      <h2 id="cabinet" className="font-display text-title font-bold">The Prime Minister’s Office and ministers</h2>
+      <h1 id="cabinet" className="font-display text-title font-bold">The Prime Minister’s Office and ministers</h1>
       <p className="mt-1 text-muted">
         {cabinet.ministers.length} ministers including the prime minister, as of {longDate(cabinet.asOf)}.
       </p>

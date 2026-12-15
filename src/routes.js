@@ -5,5 +5,6 @@ export const ROUTES = [
   { path: '/vote', label: 'Vote', longLabel: 'Confidence vote', icon: 'vote' },
   { path: '/timeline', label: 'Timeline', icon: 'timeline' },
   { path: '/system', label: 'System', longLabel: 'How it works', icon: 'system' },
+  { path: '/government', label: 'Cabinet', longLabel: 'Ministers', icon: 'government' },
   { path: '/parties', label: 'Parties', longLabel: 'Parties & leaders', icon: 'parties' },
 ]
