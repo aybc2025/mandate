@@ -44,9 +44,10 @@ export function useSelectedPath(data) {
       name: 'Signed or agreed so far',
       parties: data.signed,
       tentative: dealTiers(data).agreed,
-      note: `Parties that have signed, or agreed to sign, a coalition deal with ${data.mandate.holder}. Ringed seats have agreed to sign but not yet signed.`,
+      excluded: data.notSigning ?? {},
+      note: `Parties that have signed, or agreed to sign, a coalition deal with ${data.mandate.holder}. Ringed seats have agreed to sign but not yet signed. MKs who did not sign, such as Naftali Bennett and two UTJ MKs, are not counted.`,
     }
-    return [signed, ...data.scenarios].map((p) => ({ ...p, ...tally(p.parties, data.partyById) }))
+    return [signed, ...data.scenarios].map((p) => ({ ...p, ...tally(p.parties, data.partyById, p.excluded) }))
   }, [data])
 
   const custom = useMemo(

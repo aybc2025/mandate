@@ -30,6 +30,7 @@ Prefer Times of Israel, Jerusalem Post, Haaretz, Ynet, Israel Hayom, Kan, Reuter
 - `parties[].stance`: update where a position changed. Don't change seats, ids, colours.
 - `signed`: party ids that have signed **or agreed to sign** a coalition deal with the mandate holder (an "understanding to sign" counts).
 - `formallySigned`: the subset of `signed` whose deal a source you opened reports as actually signed. A party that has only agreed/reached an understanding to sign stays out of it. The site draws signed seats solid and agreed-to-sign seats as rings, and labels party cards accordingly. The mandate holder is always treated as signed. Use `[]` when none.
+- `notSigning` (optional): `{partyId: n}` — MKs of a party in `signed` who have not signed or agreed (e.g. they refused or voted against the deal). Their seats are not counted in "signed so far" and are drawn faint. Remove an entry when the MK signs.
 - `phase` + `mandate` when the stage changes:
   - extension granted → `phase: "extended"` (countdown then uses `extendedDeadline`; set it to the real date)
   - mandate passes to someone else → `"second-mandate"`, update `holder`, `partyId`, `start`, `deadline`, `extendedDeadline` (null if none)

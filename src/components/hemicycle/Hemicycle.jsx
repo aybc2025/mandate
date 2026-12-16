@@ -12,11 +12,17 @@ const H = CY + 2
 
 // 120-seat Knesset chart. Seats of `highlight` parties are solid; the rest are faint.
 // Parties in `tentative` (a subset of `highlight`) are drawn as rings: agreed to sign, not yet signed.
-export default function Hemicycle({ partyById, highlight, tentative = [], total, caption, legend }) {
+export default function Hemicycle({ partyById, highlight, tentative = [], excluded = {}, total, caption, legend }) {
   const seats = useMemo(() => hemicycleLayout(partyById), [partyById])
   const on = useMemo(() => new Set(highlight), [highlight])
   const ring = useMemo(() => new Set(tentative.filter((id) => on.has(id))), [tentative, on])
-  const agreedSeats = [...ring].reduce((sum, id) => sum + (partyById[id]?.seats ?? 0), 0)
+  const agreedSeats = [...ring].reduce((sum, id) => sum + (partyById[id]?.seats ?? 0) - (excluded[id] ?? 0), 0)
+  // Within a party's wedge, the seats of MKs who did not sign come last and are drawn faint.
+  const seen = {}
+  const out = seats.map(({ partyId }) => {
+    const i = (seen[partyId] = (seen[partyId] ?? -1) + 1)
+    return on.has(partyId) && i >= (partyById[partyId]?.seats ?? 0) - (excluded[partyId] ?? 0)
+  })
   const split = agreedSeats > 0 ? `${total - agreedSeats} signed + ${agreedSeats} agreed to sign` : ''
   const summary = `${caption}: ${total} of 120 seats${split ? ` (${split})` : ''}, ${total >= MAJORITY ? 'a majority' : `${MAJORITY - total} short of ${MAJORITY}`}.`
 
@@ -25,7 +31,8 @@ export default function Hemicycle({ partyById, highlight, tentative = [], total,
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={summary}>
         {seats.map((s, i) => {
           const color = partyById[s.partyId]?.color ?? '#999999'
-          const agreed = ring.has(s.partyId)
+          const agreed = ring.has(s.partyId) && !out[i]
+          const live = on.has(s.partyId) && !out[i]
           return (
             <circle
               key={i}
@@ -34,7 +41,7 @@ export default function Hemicycle({ partyById, highlight, tentative = [], total,
               cy={(CY - s.y * R).toFixed(1)}
               r={agreed ? DOT - 0.7 : DOT}
               fill={color}
-              fillOpacity={agreed ? 0.3 : on.has(s.partyId) ? 1 : 0.16}
+              fillOpacity={agreed ? 0.3 : live ? 1 : 0.16}
               stroke={agreed ? color : 'none'}
               strokeWidth={agreed ? 1.4 : 0}
             />

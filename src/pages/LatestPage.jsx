@@ -12,7 +12,7 @@ import CoalitionChart from '../components/government/CoalitionChart'
 export default function LatestPage() {
   const data = useOutletContext()
   const countdown = useCountdown(data.mandate, data.phase)
-  const signed = tally(data.signed, data.partyById)
+  const signed = tally(data.signed, data.partyById, data.notSigning)
   const { agreed } = dealTiers(data)
 
   return (
@@ -25,6 +25,7 @@ export default function LatestPage() {
             partyById={data.partyById}
             highlight={data.signed}
             tentative={agreed}
+            excluded={data.notSigning}
             total={signed.total}
             caption={`Deals with ${data.mandate.holder.split(' ').at(-1)} so far`}
             legend="all"
