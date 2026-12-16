@@ -71,12 +71,12 @@ if (d.formallySigned !== undefined) {
   for (const id of d.formallySigned || []) if (!d.signed.includes(id)) err(`formallySigned: "${id}" is not in signed`)
 }
 
-// notSigning (optional): party id -> number of that party's MKs who have not signed. Party must be in `signed`.
-if (d.notSigning !== undefined) {
-  for (const [id, n] of Object.entries(d.notSigning || {})) {
+// notSigned (optional): { partyId: n } — MKs of a party in `signed` who did not sign. Seats drop out of signed totals.
+if (d.notSigned !== undefined) {
+  for (const [id, n] of Object.entries(d.notSigned || {})) {
     const p = (d.parties || []).find((x) => x.id === id)
-    if (!p || !d.signed.includes(id)) err(`notSigning: "${id}" is not in signed`)
-    else if (!Number.isInteger(n) || n < 1 || n >= p.seats) err(`notSigning: "${id}" must be 1 to ${p.seats - 1}`)
+    if (!p || !d.signed.includes(id)) err(`notSigned: "${id}" must be a party in signed`)
+    else if (!Number.isInteger(n) || n < 1 || n >= p.seats) err(`notSigned ${id}: count must be an integer from 1 to ${p.seats - 1}`)
   }
 }
 

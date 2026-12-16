@@ -20,7 +20,7 @@ export default function PathsPage() {
             partyById={data.partyById}
             highlight={selected.parties}
             tentative={selected.tentative}
-            excluded={selected.excluded}
+            notSigned={selected.notSigned}
             total={selected.total}
             caption={selected.name}
             legend="active"

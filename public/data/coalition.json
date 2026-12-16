@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "checkedAt": "2026-12-15T12:58:33Z",
+  "checkedAt": "2026-12-15T14:40:00Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -27,7 +27,7 @@
     "together",
     "utj"
   ],
-  "notSigning": {
+  "notSigned": {
     "together": 1,
     "utj": 2
   },
@@ -105,7 +105,7 @@
         "bio": "Prime minister 2021–22 and former leader of Yamina. Runs Together jointly with Yair Lapid, founder of Yesh Atid and prime minister in the second half of 2022."
       },
       "about": "Joint list of Bennett's party and Yair Lapid's Yesh Atid.",
-      "stance": "Yesh Atid is in the government, with Yair Lapid as Foreign Minister. Bennett voted against it on Dec 10, and on Dec 11 called a minority government dependent on haredi and Arab parties a historically wrong choice, while wishing it success. He has said he will stay in the Knesset. Six of his MKs had earlier broken away to back Eisenkot."
+      "stance": "Yesh Atid and the six MKs who broke away from Bennett are in the government; Lapid is Foreign Minister. Bennett, who stayed in the Knesset, is not reported among the signers and voted against on Dec 10. On Dec 11 he called a minority government dependent on haredi and Arab parties a historically wrong choice, while wishing it success."
     },
     {
       "id": "yashar",
@@ -185,7 +185,7 @@
         "bio": "Chairs United Torah Judaism's Knesset faction in the 26th Knesset."
       },
       "about": "Ashkenazi ultra-Orthodox alliance of Agudat Yisrael and Degel HaTorah.",
-      "stance": "Joined the government under the Dec 9 agreement, which provides for a Basic Law on service within 90 days; two of its seven MKs voted against on Dec 10. Yaakov Asher and Moshe Rosenthal were approved as deputy ministers (Interior, Education) on Dec 14. Minister Yitzhak Goldknopf called the Dec 13 arrest of a haredi draft evader a disgrace. Times of Israel lists Housing for the party."
+      "stance": "Joined the government under the Dec 9 agreement signed by chair Yaakov Asher; MKs Meir Porush and Eliakim Stark did not sign and voted against on Dec 10, so five of seven MKs are counted as signed. The deal provides for a Basic Law on service within 90 days. Asher and Moshe Rosenthal were approved as deputy ministers on Dec 14. Minister Yitzhak Goldknopf called the Dec 13 arrest of a haredi draft evader a disgrace."
     },
     {
       "id": "rz",
@@ -2474,6 +2474,35 @@
         {
           "name": "Ynet",
           "url": "https://www.ynetnews.com/article/h1joxqrlxl"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-signer-counts-together-utj",
+      "date": "2026-12-15",
+      "title": "Signed-seat count excludes Bennett and UTJ's Porush and Stark",
+      "text": "Times of Israel reported on Dec 9 that UTJ's Eliakim Stark and Meir Porush did not sign the Yashar agreement, and both voted against the government the next day, leaving five of UTJ's seven MKs as signers. In Together, Ynet's account of the signed agreements names Yesh Atid and the six MKs who broke from Bennett; Bennett, who voted against, is not reported as a signer. The signed tally therefore counts 11 of Together's 12 seats and 5 of UTJ's 7.",
+      "tags": [
+        "deal",
+        "haredim",
+        "unity"
+      ],
+      "parties": [
+        "together",
+        "utj"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/utjs-stark-and-porush-did-not-sign-coalition-agreement-with-yashar-reports/"
+        },
+        {
+          "name": "Israel Realtime",
+          "url": "https://israelrealtime.substack.com/p/united-torah-judaisms-coalition-deal"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/rjzmwldlml"
         }
       ]
     }
