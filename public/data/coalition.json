@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "checkedAt": "2026-12-15T14:40:00Z",
+  "updated": "2026-12-16",
+  "checkedAt": "2026-12-16T12:59:00Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -32,14 +32,13 @@
     "utj": 2
   },
   "status": {
-    "headline": "Knesset repeals attorney-general law 59-40; security cabinet convenes and Eisenkot to meet Trump next week",
-    "summary": "Early on December 15 the Knesset finally repealed the July law weakening the attorney general, 59 to 40, with the broadcasting-law repeal scheduled for Wednesday. The eight-member security cabinet is due to hold its first meeting on Tuesday evening, and Eisenkot is expected to meet Trump in Florida next week. Ynet reports the government must pass a budget by May 4, 2027 or face automatic elections. The government relies on Ra'am's outside support, and no agreement with Shas is reported.",
+    "headline": "Security cabinet meets; Likud and Yashar clash over Gaza plan; Shas sages meet Wednesday on joining the government",
+    "summary": "On the evening of December 15 Eisenkot convened the political-security cabinet for the first time, and Likud and Yashar traded accusations over who approved the Gaza arrangements discussed by the Board of Peace. Shas's Council of Torah Sages is due to meet on Wednesday, described by Arutz Sheva as a show of rabbinic unity against joining the government. Ra'am's Abbas says its outside support is not open-ended and that the party wants a place in the coalition. The Knesset repealed the attorney-general law on December 15, the broadcasting-law repeal was reported as set for Wednesday, and Eisenkot is expected to meet Trump in Florida next week.",
     "watch": [
+      "What will the Shas Council of Torah Sages decide on joining the government?",
       "Will the Knesset pass the repeal of the broadcasting law in its final readings on Wednesday?",
       "What will come out of Eisenkot's meeting with Trump at Mar-a-Lago next week?",
-      "Whom will Supreme Court President Amit appoint to the October 7 state commission?",
-      "Will Yashar and UTJ complete their supplementary agreement within 10 days of the swearing-in?",
-      "Will the government bring a two-year budget to a first reading by early March?"
+      "Will Ra'am and Yashar open direct talks on Ra'am joining the coalition once the government is set up?"
     ]
   },
   "parties": [
@@ -73,7 +72,7 @@
         "bio": "Led Ra'am into the 2021 Bennett–Lapid government, the first time an Arab party joined an Israeli coalition."
       },
       "about": "Islamist-conservative party rooted in the southern branch of the Islamic Movement.",
-      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10 and support it from outside, without a coalition agreement. On Dec 13 Mansour Abbas said he cannot promise the government will last and that Ra'am will pursue its goals gradually, aiming to gain a foothold in the coalition. N12 had reported on Dec 12 that he told members Ra'am may discuss joining later."
+      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10 and support it from outside, without a coalition agreement. On Dec 13 Mansour Abbas said he cannot promise the government will last and that Ra'am will pursue its goals gradually, aiming to gain a foothold in the coalition. N12 had reported on Dec 12 that he told members Ra'am may discuss joining later. On Dec 14 Abbas said, per Channel 12, that its outside support is not open-ended and that it wants to join the coalition."
     },
     {
       "id": "dem",
@@ -153,7 +152,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government, and on Dec 13 said the fight would be without violence. On Dec 14 Likud called the new October 7 state commission biased and political. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government."
+      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government, and on Dec 13 said the fight would be without violence. On Dec 14 Likud called the new October 7 state commission biased and political. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government. On Dec 15 it said the government was yielding to international pressure over the Gaza plan."
     },
     {
       "id": "shas",
@@ -169,7 +168,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Voted against the government on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios for Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government. Liberman has since said he expects it to join within one to two months."
+      "stance": "Voted against the government on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios for Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government. Liberman has since said he expects it to join within one to two months. On Dec 16 its Council of Torah Sages was due to meet; Arutz Sheva says the meeting is meant to show a united rabbinic front against joining."
     },
     {
       "id": "utj",
@@ -2503,6 +2502,74 @@
         {
           "name": "Ynet",
           "url": "https://www.ynetnews.com/article/rjzmwldlml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-abbas-support-not-open-ended",
+      "date": "2026-12-14",
+      "title": "Abbas: Ra'am's outside support is not open-ended; party wants to join the coalition",
+      "text": "Times of Israel, citing Channel 12, reports Mansour Abbas told his party his support for the government is not an open-ended commitment and described it as a unilateral decision for now. He said Ra'am wants to be part of the coalition, was disappointed not to be included, and rejected Democrats and Yesh Atid proposals that would meet its demands without formal membership. He reportedly agreed to wait until the government is set up before opening direct talks.",
+      "tags": [
+        "strategy",
+        "knesset"
+      ],
+      "parties": [
+        "raam",
+        "dem",
+        "together",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/abbas-demands-raam-join-government-warns-outside-support-wont-last-forever-report/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-security-cabinet-meets-gaza-dispute",
+      "date": "2026-12-15",
+      "title": "Security cabinet holds first meeting; Likud and Yashar trade accusations over Gaza plan",
+      "text": "Ynet reports Eisenkot convened the political-security cabinet for the first time on Tuesday evening; ministers signed confidentiality documents and were briefed for about two hours on Gaza, Lebanon, Syria and Iran. The Board of Peace said Israel had agreed to Trump's Gaza plan under Netanyahu and that it would keep working with the new government. Likud and Smotrich said the government was yielding to international pressure. Yashar said earlier decisions on foreign forces in Gaza and police training in Egypt were made by the previous government and that its own cabinet had only just convened.",
+      "tags": [
+        "strategy"
+      ],
+      "parties": [
+        "yashar",
+        "likud",
+        "rz"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/ifyy0kjsm"
+        },
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/israel/diplomacy/artc-board-of-peace-says-israel-agreed-to-gaza-plan-under-netanyahu-as-likud-yashar-trade-blame"
+        },
+        {
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-israel/likud-yashar-eisenkot-gaza-trump-plan"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-shas-sages-meet-on-joining",
+      "date": "2026-12-16",
+      "title": "Shas Council of Torah Sages to meet Wednesday amid questions over joining the government",
+      "text": "Arutz Sheva reports the council is due to convene on Wednesday afternoon at the party's Jerusalem offices, its first formal meeting since the election cut Shas to six seats. The meeting is described as meant to show a united rabbinic front against joining the new coalition, after leaked recordings showed internal doubts. The report says the council ruled last week that Shas MKs must vote against forming the government.",
+      "tags": [
+        "haredim"
+      ],
+      "parties": [
+        "shas"
+      ],
+      "sources": [
+        {
+          "name": "Arutz Sheva",
+          "url": "https://www.israelnationalnews.com/news/438795"
         }
       ]
     }
