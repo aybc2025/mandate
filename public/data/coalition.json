@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "checkedAt": "2026-12-16T12:59:00Z",
+  "updated": "2026-12-17",
+  "checkedAt": "2026-12-17T13:10:00Z",
   "phase": "government-formed",
   "mandate": {
     "holder": "Gadi Eisenkot",
@@ -32,13 +32,13 @@
     "utj": 2
   },
   "status": {
-    "headline": "Security cabinet meets; Likud and Yashar clash over Gaza plan; Shas sages meet Wednesday on joining the government",
-    "summary": "On the evening of December 15 Eisenkot convened the political-security cabinet for the first time, and Likud and Yashar traded accusations over who approved the Gaza arrangements discussed by the Board of Peace. Shas's Council of Torah Sages is due to meet on Wednesday, described by Arutz Sheva as a show of rabbinic unity against joining the government. Ra'am's Abbas says its outside support is not open-ended and that the party wants a place in the coalition. The Knesset repealed the attorney-general law on December 15, the broadcasting-law repeal was reported as set for Wednesday, and Eisenkot is expected to meet Trump in Florida next week.",
+    "headline": "Shas council reaffirms staying out of the government; Knesset repeals broadcasting law 58–42 as third rollback is completed",
+    "summary": "On December 16 Shas's Council of Torah Sages unanimously reaffirmed that the party will not join Eisenkot's government and will stay in opposition, according to the Jerusalem Post, Times of Israel and World Israel News. Early on December 17 the Knesset repealed the broadcasting law 58–42 in its final reading, which Yashar says completes the repeal of three central laws (judicial selection committee, attorney-general, broadcasting). N12 reported that Ra'am's demands for joining include ministerial posts for Abbas and MK Yoav Segalovitz and a NIS 30 billion plan for Arab society. Eisenkot is expected at Mar-a-Lago with Trump, with Al Jazeera citing the week of December 20.",
     "watch": [
-      "What will the Shas Council of Torah Sages decide on joining the government?",
-      "Will the Knesset pass the repeal of the broadcasting law in its final readings on Wednesday?",
-      "What will come out of Eisenkot's meeting with Trump at Mar-a-Lago next week?",
-      "Will Ra'am and Yashar open direct talks on Ra'am joining the coalition once the government is set up?"
+      "Will Eisenkot meet Trump at Mar-a-Lago in the week of December 20, and what will come of it on Iran and Gaza?",
+      "Will the government move on the remaining rollback bills, including the repeal of the DIPI law, and on the UTJ-backed Torah study legislation?",
+      "Will Ra'am and Yashar open direct talks on Ra'am joining the coalition once the government is set up?",
+      "How will Shas, now outside the government, and Likud act in the Knesset on the draft and budget?"
     ]
   },
   "parties": [
@@ -72,7 +72,7 @@
         "bio": "Led Ra'am into the 2021 Bennett–Lapid government, the first time an Arab party joined an Israeli coalition."
       },
       "about": "Islamist-conservative party rooted in the southern branch of the Islamic Movement.",
-      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10 and support it from outside, without a coalition agreement. On Dec 13 Mansour Abbas said he cannot promise the government will last and that Ra'am will pursue its goals gradually, aiming to gain a foothold in the coalition. N12 had reported on Dec 12 that he told members Ra'am may discuss joining later. On Dec 14 Abbas said, per Channel 12, that its outside support is not open-ended and that it wants to join the coalition."
+      "stance": "Recommended Eisenkot. Its eight MKs voted for the government on Dec 10 and support it from outside, without a coalition agreement. On Dec 14 Abbas said, per Channel 12, that its outside support is not open-ended and that it wants to join the coalition. N12 reported on Dec 15 that its conditions include ministerial posts for Abbas and MK Yoav Segalovitz and a NIS 30 billion plan for Arab society."
     },
     {
       "id": "dem",
@@ -152,7 +152,7 @@
         "bio": "Israel's longest-serving prime minister (1996–99, 2009–21 and 2022–26). On trial in three corruption cases, which he denies."
       },
       "about": "Largest party in the Knesset and the core of every right-wing government since 2009.",
-      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government, and on Dec 13 said the fight would be without violence. On Dec 14 Likud called the new October 7 state commission biased and political. MK Nir Barkat has urged Netanyahu to step down as party leader to allow a unity government. On Dec 15 it said the government was yielding to international pressure over the Gaza plan."
+      "stance": "In opposition since the Dec 10 vote. Netanyahu has vowed to topple the government. MK Nir Barkat has urged him to step down as party leader to allow a unity government. On Dec 15 Likud said the government was yielding to international pressure over the Gaza plan. Likud MKs led the Dec 16-17 filibuster against the broadcasting-law repeal, per Times of Israel; Shlomo Karhi said the repeal is not the final word."
     },
     {
       "id": "shas",
@@ -168,7 +168,7 @@
         "bio": "Has led the Sephardi ultra-Orthodox party for most of the time since the late 1980s. Former interior minister."
       },
       "about": "Sephardi and Mizrahi ultra-Orthodox party, a fixture of Netanyahu governments.",
-      "stance": "Voted against the government on Dec 10. Times of Israel reports Eisenkot is holding the Interior and Religious Services portfolios for Shas if it decides to join. Aryeh Deri was reported on Dec 8 as saying Shas will not join an Eisenkot-led government. Liberman has since said he expects it to join within one to two months. On Dec 16 its Council of Torah Sages was due to meet; Arutz Sheva says the meeting is meant to show a united rabbinic front against joining."
+      "stance": "Voted against the government on Dec 10. On Dec 16 its Council of Torah Sages unanimously reaffirmed that Shas will not join the Eisenkot government; World Israel News reports it will stay in opposition. The statement cited Shabbat observance and Reform recognition, and Deri reportedly called the UTJ draft arrangement full of holes. Reports say Religious Services and Health were kept vacant in case Shas changed course."
     },
     {
       "id": "utj",
@@ -254,7 +254,7 @@
         "utj",
         "shas"
       ],
-      "note": "Exactly 61 on paper. UTJ is in the government; Interior and Religious Services are reportedly held open for Shas. Deri reportedly ruled out joining on Dec 8; Liberman has since said he expects Shas to join within one to two months."
+      "note": "Exactly 61 on paper. UTJ is in the government. On Dec 16 Shas's Council of Torah Sages reaffirmed that Shas will not join; Liberman had said he expects it to join within one to two months."
     },
     {
       "id": "change-bloc-utj",
@@ -2570,6 +2570,78 @@
         {
           "name": "Arutz Sheva",
           "url": "https://www.israelnationalnews.com/news/438795"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-raam-demands-ministerial-posts",
+      "date": "2026-12-15",
+      "title": "N12: Ra'am's conditions for joining include posts for Abbas and Segalovitz and a NIS 30 billion plan",
+      "text": "The Jerusalem Post, citing N12, reports Ra'am's demands for joining the coalition include ministerial posts for Mansour Abbas and MK Yoav Segalovitz, a crime-fighting plan, a NIS 30 billion plan for Arab society and a construction-regulation plan focused on the Negev. N12 also said Ra'am agreed to let the government stabilize before talks on joining, and it is unclear how long Abbas will wait.",
+      "tags": [
+        "strategy",
+        "consultations"
+      ],
+      "parties": [
+        "raam",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-918331"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-shas-council-reaffirms-staying-out",
+      "date": "2026-12-16",
+      "title": "Shas Council of Torah Sages reaffirms Shas will not join the Eisenkot government",
+      "text": "After meeting in Jerusalem on Wednesday, the council announced it unanimously affirmed the decision not to join, and World Israel News reports Shas will stay in opposition alongside Likud. Its statement cited Shabbat desecration and recognition of Reform Judaism, and Deri reportedly called UTJ's draft arrangement with Yashar full of holes. Times of Israel notes Eisenkot's party appeared to have reserved portfolios for Shas.",
+      "tags": [
+        "haredim",
+        "strategy"
+      ],
+      "parties": [
+        "shas",
+        "utj",
+        "yashar"
+      ],
+      "sources": [
+        {
+          "name": "Jerusalem Post via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/shas-council-torah-sages-reaffirms-172009966.html"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/shas-spiritual-leadership-rules-out-joining-leftist-eisenkot-government"
+        },
+        {
+          "name": "World Israel News",
+          "url": "https://worldisraelnews.com/shas-rules-out-joining-eisenkots-government-will-remain-in-opposition/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-broadcasting-law-repealed",
+      "date": "2026-12-17",
+      "title": "Knesset repeals broadcasting law 58–42, completing third rollback of Netanyahu-era overhaul laws",
+      "text": "After roughly four hours of opposition filibustering, mainly by Likud according to Times of Israel, the Knesset repealed the Karhi broadcasting law in its final reading early Thursday. Ynet reports Yashar says the repeal of the judicial selection committee, attorney-general and broadcasting laws is now complete, and Communications Minister Efrat Rayten promised a replacement reform. Karhi said the repeal is not the final word.",
+      "tags": [
+        "knesset"
+      ],
+      "parties": [
+        "yashar",
+        "likud"
+      ],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/byahxhe11qe"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/knesset-repeals-legislation-expanding-government-control-over-broadcast-media"
         }
       ]
     }
